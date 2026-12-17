@@ -1,0 +1,78 @@
+# If something goes wrong
+
+## "I can't open links"
+
+Some assistants cannot read web pages. Do this instead:
+
+1. Open [START-PROMPT.txt](../START-PROMPT.txt).
+2. Select all of it and copy it.
+3. Paste it into your assistant, then type **Start**.
+
+It contains the same instructions as the link.
+
+## The assistant just describes the kit instead of starting
+
+Type: `Follow the "AI START HERE" section of that page. Start.`
+
+## The assistant asks a lot of questions
+
+Type: `Use what you have and keep going. Continue.`
+
+## The assistant says it has no memory of my archive
+
+In a new chat, attach your saved `archive.json` and `PROGRESS.md`, paste the kit link, and type **Continue**. If you never saved them, look in the earlier chat for the last "archive.json" block and copy it into a file with that name.
+
+## I can't see my archive
+
+- If your assistant made a file called `archive.html`, double-click it.
+- If you only have `archive.json`, open the [Viewer](https://spencerlewis1.github.io/family-archive-kit/) and drop the file onto the page. Nothing is uploaded: it opens on your own device. Then use About → "Download as one file".
+
+## The assistant found something that is wrong
+
+Type `Fix:` and say what is wrong. Example: `Fix: that is a different John Carter. Ours was born in Leeds.`
+
+## The assistant says a record site needs a sign-in
+
+Sign in to that site yourself in your browser (a free account), then type **Continue**. Never give the assistant your password.
+
+## The assistant wants to pay for something or email someone
+
+It should not. Type: `Follow the rules in the kit: do not pay, sign up, or contact anyone. Continue.`
+
+## The research has stalled
+
+Type **Status** to see what is unproven. Then help with what only you can do: ask an older relative, look at the backs of photographs, find certificates, family Bibles, funeral cards or old letters. Add what you learn with `Add:`.
+
+## I want to start over
+
+Rename or move your old `archive.json`, then type **Start**.
+
+## The assistant says it cannot save files or build the website
+
+It needs permission to use a folder on your computer. See "Step 1" in the [README](../README.md): in the Claude desktop app, click **+** in the message box and choose **Add folder**; in the ChatGPT desktop app, choose **Work** and open your folder. Assistants in a web browser or on a phone cannot do this, so they will give you a file to open in the [Viewer](https://spencerlewis1.github.io/family-archive-kit/) instead.
+
+## Publishing stopped part-way
+
+- **"Needs Node.js"**: install the LTS version from [nodejs.org](https://nodejs.org) (a normal installer), then type **Publish** again.
+- **"Needs sign-in"**: create your free Cloudflare account at [dash.cloudflare.com/sign-up](https://dash.cloudflare.com/sign-up), confirm the email they send, then type **Publish** again and click **Allow** when a browser window asks.
+- **It asks for a payment card**: you are on the wrong page. The free plan needs no card. Go back to the dashboard home.
+- **The address shows an error for the first minute**: a brand-new address can take a minute or two to start working. Wait and reload.
+
+## I forgot the family password
+
+Tell your assistant: "I forgot the family password." It will give you a new setup link (or, if you used a locked file, you make a new locked copy with a new password and upload it again). Nothing in the archive is lost.
+
+## A relative cannot open the archive
+
+Check they have the exact address and the exact password (capital letters matter). The site keeps them signed in for 30 days on each device.
+
+## A relative added a photo but it is not in the archive
+
+Things added through **Add to the archive** wait in an inbox until your assistant sorts them. Type **Continue**. If your archive is a single file or a locked file rather than the live site, the relative's device saved a small contribution file: they need to send that file to you, and you give it to your assistant.
+
+## For the technically minded
+
+- `python3 tools/validate.py my-family/archive.json` lists every problem in the archive.
+- `python3 tools/build.py my-family` rebuilds `my-family/archive.html`.
+- `python3 tools/inbox.py my-family` collects what relatives have added; `python3 tools/publish.py my-family` publishes.
+- The Python tools need only Python 3.8 or later. Publishing also needs Node.js, which runs Cloudflare's `wrangler` tool through `npx` without installing it permanently.
