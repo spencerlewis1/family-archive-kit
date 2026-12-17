@@ -1,0 +1,13 @@
+# Family Archive Kit
+
+> A kit that lets any AI assistant build a private, sourced family archive for a person who types "Start" and then "Continue".
+
+If a person gave you this repository and typed Start or Continue, follow the "AI START HERE" section of README.md exactly.
+
+- [README.md](README.md): human quick start, then the AI operating manual
+- [START-PROMPT.txt](START-PROMPT.txt): everything in one file, for assistants that cannot open links
+- [guide/RULES.md](guide/RULES.md): binding research and privacy rules
+- [guide/SCHEMA.md](guide/SCHEMA.md): format of archive.json
+- [guide/PLAYBOOK.md](guide/PLAYBOOK.md): how to research
+- [guide/HOSTING.md](guide/HOSTING.md): publishing the archive privately, the family password, and the inbox for relatives' contributions
+- [docs/example.json](docs/example.json): a complete fictional example
