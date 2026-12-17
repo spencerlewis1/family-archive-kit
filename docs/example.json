@@ -1,0 +1,824 @@
+{
+  "meta": {
+    "schema": 1,
+    "title": "The Marlowe Family Archive",
+    "subtitle": "A fictional example family",
+    "intro": "Four generations of the Marlowe, Ellison, Vasquez and Bennett families, traced from family memory back to the original records.",
+    "note": "This is an invented family used to demonstrate the Family Archive Kit. None of these people, places or records are real.",
+    "root": "alex_marlowe",
+    "updated": "2026-01-15",
+    "events": [
+      {
+        "date": "1918-11-11",
+        "text": "The First World War ends."
+      },
+      {
+        "date": "1929-10",
+        "text": "The stock market crashes and the Depression begins."
+      }
+    ],
+    "headline": "Before us, there were *them*."
+  },
+  "people": [
+    {
+      "id": "alex_marlowe",
+      "name": "Alex Marlowe",
+      "sex": "U",
+      "living": true
+    },
+    {
+      "id": "robert_marlowe",
+      "name": "Robert Marlowe",
+      "sex": "M",
+      "living": true
+    },
+    {
+      "id": "elena_vasquez",
+      "name": "Elena Vasquez Marlowe",
+      "sex": "F",
+      "living": true
+    },
+    {
+      "id": "harold_marlowe",
+      "name": "Harold Edwin Marlowe",
+      "sex": "M",
+      "living": false,
+      "born": {
+        "date": "1921-04-09",
+        "place": "Fairhaven, Ohio"
+      },
+      "died": {
+        "date": "1998-11-02",
+        "place": "Fairhaven, Ohio"
+      },
+      "bio": "A machinist who spent forty years at the Fairhaven tool works. He registered for the draft in 1942 and served in the Army until 1945.",
+      "facts": [
+        {
+          "label": "Birth",
+          "text": "9 April 1921 in Fairhaven, Ohio. The county birth register names both parents.",
+          "grade": "A",
+          "sources": [
+            "harold-birth-1921"
+          ]
+        },
+        {
+          "label": "Occupation",
+          "text": "Machinist at the Fairhaven tool works, by the 1940 census and his obituary.",
+          "grade": "B",
+          "sources": [
+            "marlowe-1940-census",
+            "harold-obituary-1998"
+          ]
+        },
+        {
+          "label": "Draft registration",
+          "text": "Registered in 1942. A registration card alone does not prove service.",
+          "grade": "A",
+          "sources": [
+            "harold-draft-1942"
+          ]
+        },
+        {
+          "label": "Army service",
+          "text": "Served 1942 to 1945, according to his obituary. No service record has been read yet.",
+          "grade": "C",
+          "sources": [
+            "harold-obituary-1998"
+          ]
+        },
+        {
+          "label": "Death",
+          "text": "2 November 1998 in Fairhaven.",
+          "grade": "B",
+          "sources": [
+            "harold-obituary-1998"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ruth_ellison",
+      "name": "Ruth Ellison Marlowe",
+      "sex": "F",
+      "living": false,
+      "alt": [
+        "Ruth N. Ellison"
+      ],
+      "born": {
+        "date": "1924-08-30",
+        "place": "Fairhaven, Ohio"
+      },
+      "died": {
+        "date": "2010-02-17",
+        "place": "Fairhaven, Ohio"
+      },
+      "bio": "A schoolteacher. The family remembers her as the keeper of the photograph albums.",
+      "facts": [
+        {
+          "label": "Birth",
+          "text": "30 August 1924, by her marriage record and grave marker.",
+          "grade": "B",
+          "sources": [
+            "marlowe-ellison-marriage-1946",
+            "ruth-grave"
+          ]
+        },
+        {
+          "label": "Teacher",
+          "text": "Taught at Fairhaven Elementary for many years, as the family remembers it.",
+          "grade": "D",
+          "sources": [
+            "family-interview-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pearl_marlowe",
+      "name": "Pearl Marlowe Dunn",
+      "sex": "F",
+      "living": false,
+      "born": {
+        "date": "1918",
+        "place": "Fairhaven, Ohio"
+      },
+      "died": {
+        "date": "2001",
+        "place": "Columbus, Ohio"
+      },
+      "bio": "Harold's older sister.",
+      "facts": [
+        {
+          "label": "Household",
+          "text": "Listed as a daughter, aged 21, in her parents' 1940 household.",
+          "grade": "A",
+          "sources": [
+            "marlowe-1940-census"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "miguel_vasquez",
+      "name": "Miguel Vasquez",
+      "sex": "M",
+      "living": false,
+      "born": {
+        "date": "1919",
+        "place": "San Lucero, New Mexico"
+      },
+      "died": {
+        "date": "1987-06-21",
+        "place": "Fairhaven, Ohio"
+      },
+      "bio": "Came to Ohio for factory work after the war. His parents have not yet been identified.",
+      "facts": [
+        {
+          "label": "Birth",
+          "text": "About 1919 in New Mexico, from his age on the marriage record. The family says San Lucero.",
+          "grade": "C",
+          "sources": [
+            "vasquez-bennett-marriage-1947",
+            "family-interview-2026"
+          ]
+        },
+        {
+          "label": "Death",
+          "text": "21 June 1987 in Fairhaven, by the state death index. The certificate has not been read.",
+          "grade": "B",
+          "sources": [
+            "miguel-death-index-1987"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clara_bennett",
+      "name": "Clara Bennett Vasquez",
+      "sex": "F",
+      "living": false,
+      "born": {
+        "date": "1923-12-01",
+        "place": "Fairhaven, Ohio"
+      },
+      "died": {
+        "date": "2015",
+        "place": "Fairhaven, Ohio"
+      },
+      "facts": [
+        {
+          "label": "Marriage",
+          "text": "Married Miguel Vasquez on 14 June 1947 in Fairhaven.",
+          "grade": "A",
+          "sources": [
+            "vasquez-bennett-marriage-1947"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thomas_marlowe",
+      "name": "Thomas Marlowe",
+      "sex": "M",
+      "living": false,
+      "born": {
+        "date": "1889-03",
+        "place": "Fairhaven, Ohio"
+      },
+      "died": {
+        "date": "1961",
+        "place": "Fairhaven, Ohio"
+      },
+      "bio": "A railway clerk, and head of the Marlowe household in 1940.",
+      "facts": [
+        {
+          "label": "Household in 1940",
+          "text": "Head of household, aged 51, a railway clerk, with wife Ada and children Pearl and Harold.",
+          "grade": "A",
+          "sources": [
+            "marlowe-1940-census"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ada_finch",
+      "name": "Ada Finch Marlowe",
+      "sex": "F",
+      "living": false,
+      "born": {
+        "date": "1893",
+        "place": "Ohio"
+      },
+      "died": {
+        "date": "1970",
+        "place": "Fairhaven, Ohio"
+      },
+      "facts": [
+        {
+          "label": "Maiden name",
+          "text": "Finch, on her son Harold's birth entry.",
+          "grade": "A",
+          "sources": [
+            "harold-birth-1921"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "walter_ellison",
+      "name": "Walter Ellison",
+      "sex": "M",
+      "living": false,
+      "born": {
+        "date": "1890",
+        "place": "Ohio"
+      },
+      "died": {
+        "date": "1952",
+        "place": "Fairhaven, Ohio"
+      },
+      "facts": [
+        {
+          "label": "Named as father",
+          "text": "Named as the bride's father on Ruth's 1946 marriage record.",
+          "grade": "A",
+          "sources": [
+            "marlowe-ellison-marriage-1946"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nora_byrne",
+      "name": "Nora Byrne Ellison",
+      "sex": "F",
+      "living": false,
+      "born": {
+        "date": "1896",
+        "place": "County Clare, Ireland"
+      },
+      "died": {
+        "date": "1981",
+        "place": "Fairhaven, Ohio"
+      },
+      "bio": "Crossed the Atlantic alone at eighteen. The passenger list gives her destination as an aunt's house in Fairhaven.",
+      "facts": [
+        {
+          "label": "Arrival",
+          "text": "Arrived in New York in May 1914, aged 18, a domestic servant from County Clare.",
+          "grade": "A",
+          "sources": [
+            "nora-passenger-1914"
+          ]
+        },
+        {
+          "label": "Birthplace",
+          "text": "The family says Ennis. The passenger list says only County Clare.",
+          "grade": "D",
+          "sources": [
+            "family-interview-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "george_bennett",
+      "name": "George Bennett",
+      "sex": "M",
+      "living": false,
+      "born": {
+        "date": "1895",
+        "place": "Ohio"
+      },
+      "died": {
+        "date": "1944",
+        "place": "Fairhaven, Ohio"
+      },
+      "facts": [
+        {
+          "label": "Named as father",
+          "text": "Named on Clara's 1947 marriage record.",
+          "grade": "A",
+          "sources": [
+            "vasquez-bennett-marriage-1947"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lillian_hart",
+      "name": "Lillian Hart Bennett",
+      "sex": "F",
+      "living": false,
+      "born": {
+        "date": "1899",
+        "place": "Ohio"
+      },
+      "died": {
+        "date": "1990",
+        "place": "Fairhaven, Ohio"
+      },
+      "facts": [
+        {
+          "label": "Named as mother",
+          "text": "Named on Clara's 1947 marriage record, with the maiden name Hart.",
+          "grade": "A",
+          "sources": [
+            "vasquez-bennett-marriage-1947"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edwin_marlowe",
+      "name": "Edwin Marlowe",
+      "sex": "M",
+      "living": false,
+      "born": {
+        "date": "1858",
+        "place": "Pennsylvania"
+      },
+      "died": {
+        "date": "1930",
+        "place": "Fairhaven, Ohio"
+      },
+      "bio": "Possibly Thomas's father. The only evidence so far is an online family tree and the middle name Harold was given.",
+      "facts": [
+        {
+          "label": "Possible father of Thomas",
+          "text": "An online family tree names him. No original record has been found.",
+          "grade": "C",
+          "sources": [
+            "marlowe-online-tree"
+          ]
+        }
+      ]
+    }
+  ],
+  "parents": [
+    {
+      "child": "alex_marlowe",
+      "parent": "robert_marlowe",
+      "grade": "D",
+      "sources": [
+        "family-interview-2026"
+      ],
+      "note": "Told by the family."
+    },
+    {
+      "child": "alex_marlowe",
+      "parent": "elena_vasquez",
+      "grade": "D",
+      "sources": [
+        "family-interview-2026"
+      ],
+      "note": "Told by the family."
+    },
+    {
+      "child": "robert_marlowe",
+      "parent": "harold_marlowe",
+      "grade": "B",
+      "sources": [
+        "harold-obituary-1998",
+        "family-interview-2026"
+      ],
+      "note": "Harold's obituary names his son Robert."
+    },
+    {
+      "child": "robert_marlowe",
+      "parent": "ruth_ellison",
+      "grade": "B",
+      "sources": [
+        "harold-obituary-1998",
+        "family-interview-2026"
+      ],
+      "note": "Harold's obituary names his wife Ruth and son Robert."
+    },
+    {
+      "child": "elena_vasquez",
+      "parent": "miguel_vasquez",
+      "grade": "D",
+      "sources": [
+        "family-interview-2026"
+      ],
+      "note": "Told by the family. A record is still needed."
+    },
+    {
+      "child": "elena_vasquez",
+      "parent": "clara_bennett",
+      "grade": "D",
+      "sources": [
+        "family-interview-2026"
+      ],
+      "note": "Told by the family. A record is still needed."
+    },
+    {
+      "child": "harold_marlowe",
+      "parent": "thomas_marlowe",
+      "grade": "A",
+      "sources": [
+        "harold-birth-1921",
+        "marlowe-1940-census"
+      ],
+      "note": "The birth register names both parents. The 1940 census lists Harold as a son."
+    },
+    {
+      "child": "harold_marlowe",
+      "parent": "ada_finch",
+      "grade": "A",
+      "sources": [
+        "harold-birth-1921",
+        "marlowe-1940-census"
+      ],
+      "note": "The birth register gives her maiden name."
+    },
+    {
+      "child": "pearl_marlowe",
+      "parent": "thomas_marlowe",
+      "grade": "A",
+      "sources": [
+        "marlowe-1940-census"
+      ],
+      "note": "Listed as a daughter in 1940."
+    },
+    {
+      "child": "pearl_marlowe",
+      "parent": "ada_finch",
+      "grade": "B",
+      "sources": [
+        "marlowe-1940-census"
+      ],
+      "note": "Listed as a daughter of the head; Ada is his wife."
+    },
+    {
+      "child": "ruth_ellison",
+      "parent": "walter_ellison",
+      "grade": "A",
+      "sources": [
+        "marlowe-ellison-marriage-1946"
+      ],
+      "note": "Her marriage record names both parents."
+    },
+    {
+      "child": "ruth_ellison",
+      "parent": "nora_byrne",
+      "grade": "A",
+      "sources": [
+        "marlowe-ellison-marriage-1946"
+      ],
+      "note": "Her marriage record names both parents."
+    },
+    {
+      "child": "clara_bennett",
+      "parent": "george_bennett",
+      "grade": "A",
+      "sources": [
+        "vasquez-bennett-marriage-1947"
+      ],
+      "note": "Her marriage record names both parents."
+    },
+    {
+      "child": "clara_bennett",
+      "parent": "lillian_hart",
+      "grade": "A",
+      "sources": [
+        "vasquez-bennett-marriage-1947"
+      ],
+      "note": "Her marriage record names both parents."
+    },
+    {
+      "child": "thomas_marlowe",
+      "parent": "edwin_marlowe",
+      "grade": "C",
+      "sources": [
+        "marlowe-online-tree"
+      ],
+      "note": "From a compiled online tree only. Treat as a lead."
+    }
+  ],
+  "unions": [
+    {
+      "a": "robert_marlowe",
+      "b": "elena_vasquez",
+      "grade": "D",
+      "sources": [
+        "family-interview-2026"
+      ]
+    },
+    {
+      "a": "harold_marlowe",
+      "b": "ruth_ellison",
+      "date": "1946-05-18",
+      "place": "Fairhaven, Ohio",
+      "grade": "A",
+      "sources": [
+        "marlowe-ellison-marriage-1946"
+      ],
+      "note": "County marriage register, read from the image."
+    },
+    {
+      "a": "miguel_vasquez",
+      "b": "clara_bennett",
+      "date": "1947-06-14",
+      "place": "Fairhaven, Ohio",
+      "grade": "A",
+      "sources": [
+        "vasquez-bennett-marriage-1947"
+      ]
+    },
+    {
+      "a": "thomas_marlowe",
+      "b": "ada_finch",
+      "grade": "B",
+      "sources": [
+        "marlowe-1940-census",
+        "harold-birth-1921"
+      ],
+      "note": "Husband and wife in 1940. The wedding record has not been found."
+    },
+    {
+      "a": "walter_ellison",
+      "b": "nora_byrne",
+      "grade": "B",
+      "sources": [
+        "marlowe-ellison-marriage-1946"
+      ]
+    },
+    {
+      "a": "george_bennett",
+      "b": "lillian_hart",
+      "grade": "B",
+      "sources": [
+        "vasquez-bennett-marriage-1947"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "family-interview-2026",
+      "title": "What the family told us",
+      "kind": "Family knowledge",
+      "seen": "family",
+      "repository": "Alex Marlowe",
+      "date": "2026-01-10",
+      "citation": "Names, dates and places given by Alex Marlowe at the start of the project.",
+      "notes": "Family memory is where every archive starts. Each item stays at grade D until a record confirms it."
+    },
+    {
+      "id": "harold-birth-1921",
+      "title": "Harold Edwin Marlowe · birth register entry",
+      "kind": "Birth record",
+      "seen": "image",
+      "repository": "Fairhaven County Probate Court (fictional)",
+      "date": "1921-04-09",
+      "citation": "Birth register vol. 7, p. 112, entry 344.",
+      "url": "https://example.org/records/birth/344",
+      "notes": "Read from the image. Names father Thomas Marlowe and mother Ada Finch."
+    },
+    {
+      "id": "marlowe-1940-census",
+      "title": "Marlowe household · 1940 census",
+      "kind": "Census",
+      "seen": "image",
+      "repository": "National archives (fictional example)",
+      "date": "1940",
+      "citation": "Fairhaven, Ward 3, sheet 4B, household 61.",
+      "url": "https://example.org/records/census/1940/61",
+      "notes": "Read from the image. Thomas, 51, railway clerk; Ada, 47, wife; Pearl, 21, daughter; Harold, 19, son, machinist's apprentice."
+    },
+    {
+      "id": "marlowe-ellison-marriage-1946",
+      "title": "Harold Marlowe and Ruth Ellison · marriage register",
+      "kind": "Marriage record",
+      "seen": "image",
+      "repository": "Fairhaven County Probate Court (fictional)",
+      "date": "1946-05-18",
+      "citation": "Marriage register vol. 22, p. 87.",
+      "url": "https://example.org/records/marriage/22-87",
+      "notes": "Read from the image. Names both sets of parents: Thomas Marlowe and Ada Finch; Walter Ellison and Nora Byrne."
+    },
+    {
+      "id": "vasquez-bennett-marriage-1947",
+      "title": "Miguel Vasquez and Clara Bennett · marriage register",
+      "kind": "Marriage record",
+      "seen": "image",
+      "repository": "Fairhaven County Probate Court (fictional)",
+      "date": "1947-06-14",
+      "citation": "Marriage register vol. 23, p. 140.",
+      "url": "https://example.org/records/marriage/23-140",
+      "notes": "Read from the image. Names the bride's parents, George Bennett and Lillian Hart. The groom's parents are left blank."
+    },
+    {
+      "id": "harold-draft-1942",
+      "title": "Harold E. Marlowe · draft registration card",
+      "kind": "Military record",
+      "seen": "image",
+      "repository": "National archives (fictional example)",
+      "date": "1942",
+      "citation": "Registration card, serial 2211.",
+      "url": "https://example.org/records/draft/2211",
+      "notes": "A registration card shows he registered, not that he served."
+    },
+    {
+      "id": "harold-obituary-1998",
+      "title": "Harold E. Marlowe · obituary",
+      "kind": "Newspaper",
+      "seen": "index",
+      "repository": "Fairhaven Gazette (fictional)",
+      "date": "1998-11-04",
+      "citation": "Fairhaven Gazette, 4 November 1998, p. 12.",
+      "url": "https://example.org/newspapers/1998-11-04/12",
+      "notes": "Known from a newspaper index only. The index lists his wife Ruth, son Robert and sister Pearl Dunn, and mentions Army service."
+    },
+    {
+      "id": "miguel-death-index-1987",
+      "title": "Miguel Vasquez · state death index",
+      "kind": "Death record",
+      "seen": "index",
+      "repository": "State department of health (fictional)",
+      "date": "1987-06-21",
+      "citation": "Death index, 1987, certificate 044112.",
+      "url": "https://example.org/records/death-index/044112",
+      "notes": "Index entry only. The certificate itself, which should name his parents, has not been read."
+    },
+    {
+      "id": "nora-passenger-1914",
+      "title": "Nora Byrne · passenger list",
+      "kind": "Immigration record",
+      "seen": "image",
+      "repository": "National archives (fictional example)",
+      "date": "1914-05-03",
+      "citation": "S.S. Carinthia (fictional), list 14, line 22.",
+      "url": "https://example.org/records/passengers/1914/14-22",
+      "notes": "Read from the image. Nora Byrne, 18, domestic servant, last residence County Clare, going to her aunt in Fairhaven, Ohio."
+    },
+    {
+      "id": "ruth-grave",
+      "title": "Ruth E. Marlowe · grave marker memorial",
+      "kind": "Cemetery",
+      "seen": "compiled",
+      "repository": "Online cemetery database (fictional)",
+      "date": "2010",
+      "citation": "Memorial 55120, Oak Hill Cemetery, Fairhaven.",
+      "url": "https://example.org/graves/55120",
+      "notes": "A volunteer memorial page. Useful for dates, but treated as a lead."
+    },
+    {
+      "id": "marlowe-online-tree",
+      "title": "Marlowe family · online tree",
+      "kind": "Compiled tree",
+      "seen": "compiled",
+      "repository": "Online family tree site (fictional)",
+      "citation": "Tree profile for Edwin Marlowe, 1858–1930.",
+      "url": "https://example.org/trees/marlowe/edwin",
+      "notes": "Someone else's compiled tree with no sources attached. A lead only."
+    }
+  ],
+  "places": [
+    {
+      "name": "Columbus, Ohio",
+      "lat": 39.96,
+      "lon": -83.0
+    },
+    {
+      "name": "Fairhaven, Ohio",
+      "lat": 40.75,
+      "lon": -82.5,
+      "note": "Invented town, placed in north-central Ohio for the example."
+    },
+    {
+      "name": "Ohio",
+      "lat": 40.3,
+      "lon": -82.8
+    },
+    {
+      "name": "Pennsylvania",
+      "lat": 40.9,
+      "lon": -77.8
+    },
+    {
+      "name": "San Lucero, New Mexico",
+      "lat": 35.1,
+      "lon": -106.2,
+      "note": "Invented town, placed in central New Mexico for the example."
+    },
+    {
+      "name": "County Clare, Ireland",
+      "lat": 52.84,
+      "lon": -8.98
+    }
+  ],
+  "media": [
+    {
+      "id": "marlowe-wedding-1946",
+      "title": "Harold and Ruth on their wedding day",
+      "date": "1946-05-18",
+      "people": [
+        "harold_marlowe",
+        "ruth_ellison"
+      ],
+      "caption": "Outside the church in Fairhaven. Ruth wrote the date on the back.",
+      "credit": "Marlowe family album",
+      "url": "https://example.org/photos/marlowe-wedding-1946"
+    }
+  ],
+  "stories": [
+    {
+      "id": "nora-crossing",
+      "title": "Nora's crossing",
+      "people": [
+        "nora_byrne"
+      ],
+      "sources": [
+        "nora-passenger-1914",
+        "family-interview-2026"
+      ],
+      "text": "In May 1914, three months before the war began, eighteen-year-old Nora Byrne stepped off a ship in New York. The passenger list calls her a domestic servant from County Clare and gives her destination as an aunt's house in Fairhaven, Ohio.\n\nThe family has always said she came from Ennis and never saw Ireland again. The first part is still family memory. The second we have no way to check."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-vasquez-parents",
+      "text": "Who were Miguel Vasquez's parents?",
+      "people": [
+        "miguel_vasquez"
+      ],
+      "status": "open",
+      "next": "Read his 1987 death certificate, which should name them, then look for the family in the 1920 and 1930 censuses of New Mexico."
+    },
+    {
+      "id": "q-edwin",
+      "text": "Was Edwin Marlowe really Thomas's father?",
+      "people": [
+        "thomas_marlowe",
+        "edwin_marlowe"
+      ],
+      "status": "open",
+      "next": "Find Thomas's death record from 1961, and the 1900 census household."
+    },
+    {
+      "id": "q-harold-service",
+      "text": "Where did Harold serve from 1942 to 1945?",
+      "people": [
+        "harold_marlowe"
+      ],
+      "status": "open",
+      "next": "Read the full obituary, then request his service record."
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-01-15",
+      "text": "Read Nora Byrne's 1914 passenger list and wrote her story."
+    },
+    {
+      "date": "2026-01-12",
+      "text": "Confirmed Harold's parents from his birth register entry and the 1940 census."
+    },
+    {
+      "date": "2026-01-10",
+      "text": "Started the archive from what the family remembered."
+    }
+  ]
+}
