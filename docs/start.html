@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Family Archive Kit: copy the kit for your assistant</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(900px 500px at 70% 30%,rgba(31,59,45,.6),transparent 70%),#0d1210;color:#f5f1e6;font:18px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;padding:28px}
+main{max-width:660px;margin:6vh auto}
+.e{font:600 .74rem sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#b99a5b}
+h1{font:500 clamp(2rem,7vw,3.2rem)/1.1 "Iowan Old Style","Palatino Linotype",Georgia,serif;margin:.3em 0 .5em}
+h1 em{color:#dcc592}
+p,li{color:#cfd3cb}
+ol{padding-left:1.3em}li{margin:.5em 0}
+strong{color:#f5f1e6}
+button{font:600 1.15rem sans-serif;padding:16px 30px;border-radius:999px;border:0;background:#dcc592;color:#1a1710;cursor:pointer;margin:14px 0}
+button:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid #dcc592;outline-offset:3px}
+#msg{min-height:1.6em;color:#8fc9ad;font-weight:600}
+textarea{width:100%;height:150px;margin-top:10px;background:#141b17;color:#a9b0a6;border:1px solid #3a463f;border-radius:10px;padding:12px;font:12px/1.4 ui-monospace,Menlo,Consolas,monospace}
+a{color:#dcc592}
+.s{font-size:.9rem;color:#a9b0a6}
+</style>
+</head>
+<body>
+<main>
+<div class="e">Family Archive Kit</div>
+<h1>Copy the kit for your <em>assistant</em></h1>
+<p>Use this page if your AI assistant said it could not open the link.</p>
+<ol>
+<li>Press <strong>Copy the kit</strong>.</li>
+<li>Go to your assistant and <strong>paste</strong> (Ctrl+V, or ⌘V on a Mac). It is long. That is normal.</li>
+<li>Send it, then type <strong>Start</strong>.</li>
+</ol>
+<button id="go" disabled>Loading…</button>
+<p id="msg" role="status"></p>
+<p class="s">If the button does not work, click inside the box below, select everything (Ctrl+A or ⌘A), and copy it (Ctrl+C or ⌘C).</p>
+<label class="s" for="t">The kit as text</label>
+<textarea id="t" readonly></textarea>
+<p class="s"><a href="./">See the example archive</a> · <a href="https://github.com/spencerlewis1/family-archive-kit">Back to the kit</a></p>
+</main>
+<script>
+(function(){
+  var go=document.getElementById('go'),t=document.getElementById('t'),msg=document.getElementById('msg');
+  fetch('start.txt').then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(x){t.value=x;go.disabled=false;go.textContent='Copy the kit'}).catch(function(){go.textContent='Could not load';msg.style.color='#f0b3a8';msg.textContent='The kit text could not be loaded. Please reload this page.'});
+  function done(){msg.textContent='Copied. Now paste it into your assistant, send it, and type Start.';go.textContent='Copied ✓'}
+  function old(){t.focus();t.select();try{if(document.execCommand('copy'))return done()}catch(e){}msg.textContent='Please copy it by hand: the text is selected in the box below.'}
+  go.onclick=function(){if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t.value).then(done,old);else old()};
+})();
+</script>
+</body>
+</html>
