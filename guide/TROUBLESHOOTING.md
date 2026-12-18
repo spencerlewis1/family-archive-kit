@@ -4,9 +4,11 @@
 
 Some assistants cannot read web pages. Do this instead:
 
-1. Open [START-PROMPT.txt](../START-PROMPT.txt).
-2. Select all of it and copy it.
-3. Paste it into your assistant, then type **Start**.
+1. Open [the copy page](https://spencerlewis1.github.io/family-archive-kit/start.html) and press **Copy**.
+2. Paste into your assistant.
+3. Type **Start**.
+
+(If the Copy button does not work in your browser, open [START-PROMPT.txt](../START-PROMPT.txt), select all of it, and copy it by hand.)
 
 It contains the same instructions as the link.
 
