@@ -43,6 +43,8 @@ https://github.com/spencerlewis1/family-archive-kit
 Start
 ```
 
+**If your assistant says it cannot open the link** (some cannot read web pages), open **[this page](https://spencerlewis1.github.io/family-archive-kit/start.html)**, press the big **Copy** button, paste into your assistant, and then type **Start**. It is the same kit as text.
+
 ### Step 3. Answer its questions
 
 It asks about you, your parents and your grandparents. Rough answers and "I don't know" are fine. In a few minutes you will have a first version of your archive.
