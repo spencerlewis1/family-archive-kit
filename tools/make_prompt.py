@@ -29,4 +29,6 @@ parts = [
 ]
 out = ("\n\n" + "=" * 78 + "\n\n").join(parts) + "\n"
 open(os.path.join(ROOT, "START-PROMPT.txt"), "w", encoding="utf-8").write(out)
-print("Wrote START-PROMPT.txt (%d KB)" % (len(out.encode()) // 1024))
+# The same text, served by GitHub Pages for docs/start.html (the one-button "copy the kit" page).
+open(os.path.join(ROOT, "docs", "start.txt"), "w", encoding="utf-8").write(out)
+print("Wrote START-PROMPT.txt and docs/start.txt (%d KB)" % (len(out.encode()) // 1024))
