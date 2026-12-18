@@ -1,0 +1,10 @@
+# A real family's archive must never be committed to this public kit.
+my-family/
+my-family*/
+*.private.json
+archive.html
+.dev.vars
+.wrangler/
+node_modules/
+__pycache__/
+.DS_Store
