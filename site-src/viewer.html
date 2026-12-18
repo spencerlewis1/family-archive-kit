@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Family Archive</title>
+<style>
+@font-face{font-family:"Fraunces";src:url(data:font/woff2;base64,%%FONT_NORMAL%%) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Fraunces";src:url(data:font/woff2;base64,%%FONT_ITALIC%%) format("woff2");font-weight:100 900;font-style:italic;font-display:swap}
+:root{--ink:#0d1210;--ink2:#141b17;--ink3:#1c2620;--forest:#1f3b2d;--brass:#b99a5b;--brass2:#dcc592;--bone:#f5f1e6;--paper:#fbf9f3;--line:#ddd5c0;--text:#23211c;--mut:#6b665a;--dmut:#a9b0a6;
+--gA:#2f7d57;--gB:#2c7f93;--gC:#b07a1c;--gD:#7a5ab0;--gE:#a5483d;
+--serif:"Fraunces","Iowan Old Style","Palatino Linotype",Georgia,serif;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Helvetica,Arial,sans-serif;--mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;--hh:58px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--ink);color:var(--text);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08;margin:0;letter-spacing:-.01em}
+em.b{font-style:italic;color:var(--brass2)}
+:focus-visible{outline:3px solid var(--brass2);outline-offset:2px;border-radius:4px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:8px;top:8px;background:var(--bone);color:var(--ink);padding:8px 12px;z-index:99;border-radius:6px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+header.top{position:sticky;top:0;z-index:20;background:rgba(20,27,23,.96);border-bottom:1px solid rgba(185,154,91,.45);backdrop-filter:blur(8px)}
+.bar{display:flex;align-items:center;gap:8px 14px;min-height:var(--hh);padding:6px 18px;max-width:1500px;margin:0 auto;flex-wrap:wrap}
+.brand{font:500 1.22rem/1 var(--serif);color:var(--bone);text-decoration:none;white-space:nowrap;margin-right:8px}
+.brand em{color:var(--brass2)}
+nav{display:flex;gap:2px;flex:1 1 auto;overflow-x:auto;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{color:#d6d9d2;text-decoration:none;padding:7px 9px;border-radius:7px 7px 0 0;font-size:.93rem;white-space:nowrap;border-bottom:2px solid transparent}
+nav a:hover{color:#fff}
+nav a[aria-current=page]{background:var(--ink3);color:#fff;border-bottom-color:var(--brass)}
+.tools{display:flex;gap:8px;align-items:center}
+header.top .tools input[type=search]{background:var(--ink3);border:1px solid #3a463f;color:var(--bone);border-radius:999px;padding:7px 14px;font:inherit;font-size:.9rem;width:150px}
+header.top .tools input::placeholder{color:#8d968c}
+.pill{display:inline-block;border-radius:999px;padding:8px 16px;font:600 .9rem var(--sans);text-decoration:none;border:1px solid var(--brass);color:var(--brass2);background:transparent;cursor:pointer;white-space:nowrap}
+.pill.gold{background:var(--brass2);color:#1a1710;border-color:var(--brass2)}
+.pill.big{padding:13px 22px;font-size:1rem}
+.pill:hover{filter:brightness(1.08)}
+
+.dark{background:radial-gradient(1200px 600px at 78% 40%,rgba(31,59,45,.55),transparent 70%),var(--ink);color:var(--bone);position:relative;overflow:hidden}
+.light{background:var(--bone);color:var(--text)}
+.wrap{max-width:1180px;margin:0 auto;padding:44px 22px;position:relative}
+.dark .wrap{padding:56px 22px}
+.eyebrow{font:600 .74rem var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--brass)}
+.dark h1{font-size:clamp(2.3rem,6.2vw,4.6rem);margin:.25em 0 .3em;color:var(--bone)}
+.home h1{font-size:clamp(2.8rem,8.6vw,6.6rem);max-width:12ch}
+.lead{font:400 clamp(1.05rem,2vw,1.3rem)/1.5 var(--serif);color:#e6e2d6;max-width:36em;margin:.4em 0}
+.dark p{color:#cfd3cb}.dark a{color:var(--brass2)}
+.dark .mut{color:var(--dmut)}
+.mut{color:var(--mut)}.small{font-size:.87rem}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.rings{position:absolute;right:-12%;top:-30%;width:min(1100px,95vw);opacity:.55;pointer-events:none}
+.light h2{font-size:clamp(1.5rem,3vw,2.1rem);margin:1.6em 0 .55em}
+.light h2:first-child{margin-top:0}
+.light h3{font-size:1.15rem;margin:0 0 .4em}
+.light a{color:#1f4d3f}.light a.btn{color:#fff}.light a.btn.alt{color:#1f4d3f}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.stat{font:500 2.4rem/1 var(--serif);color:#1f4d3f}
+.g{display:inline-block;min-width:1.55em;text-align:center;font:700 .72rem var(--sans);border-radius:5px;padding:2px 5px;color:#fff;vertical-align:middle}
+.gA{background:var(--gA)}.gB{background:var(--gB)}.gC{background:var(--gC)}.gD{background:var(--gD)}.gE{background:var(--gE)}
+.tag{display:inline-block;font-size:.76rem;border:1px solid var(--line);border-radius:999px;padding:1px 9px;color:var(--mut);background:#fff8}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 .72rem var(--sans);color:var(--mut);text-transform:uppercase;letter-spacing:.08em}
+ul.plain{list-style:none;padding:0;margin:0}
+ul.plain li{padding:9px 0;border-bottom:1px solid var(--line)}
+ul.plain li:last-child{border-bottom:0}
+.pname{font-weight:600;text-decoration:none;border-bottom:1px solid rgba(31,77,63,.35)}
+.dark .pname{border-bottom-color:rgba(220,197,146,.5)}
+sup a{text-decoration:none;font-size:.76rem}
+.bars{display:grid;grid-template-columns:auto 1fr auto;gap:8px 12px;align-items:center}
+.barw{background:#e6dfcd;border-radius:6px;height:10px;overflow:hidden}.barw i{display:block;height:100%}
+.note{border-left:3px solid var(--brass);padding:10px 14px;background:rgba(185,154,91,.1);border-radius:0 8px 8px 0}
+input[type=search],input[type=text],input[type=password],textarea,select{font:inherit;padding:10px 12px;border:1px solid #cfc6b0;border-radius:9px;background:#fff;color:var(--text);width:100%}
+label{font-weight:600;display:block;margin:14px 0 5px}
+.btn{display:inline-block;border:0;background:#1f4d3f;color:#fff;padding:11px 18px;border-radius:9px;font:600 1rem var(--sans);cursor:pointer;text-decoration:none}
+.btn.alt{background:transparent;color:#1f4d3f;border:1px solid #1f4d3f}
+.btn[disabled]{opacity:.5;cursor:default}
+
+.phead{display:grid;grid-template-columns:230px 1fr;gap:44px;align-items:start}
+.frame{background:var(--ink3);border:1px solid #3b4a41;border-radius:10px;padding:8px;box-shadow:0 20px 50px rgba(0,0,0,.45)}
+.frame .in{aspect-ratio:4/5;border:1px solid rgba(185,154,91,.55);border-radius:5px;background:linear-gradient(160deg,#254535,#16261e);display:grid;place-items:center;overflow:hidden}
+.frame .in span{font:500 4rem var(--serif);color:var(--brass2);letter-spacing:.04em}
+.frame img{width:100%;height:100%;object-fit:cover;display:block}
+.dates{font:400 .95rem/1.7 var(--mono);color:var(--brass2)}
+.life{background:var(--ink);color:var(--bone);border-radius:14px;padding:22px 26px 30px;margin-bottom:26px}
+.life .yrs{display:flex;justify-content:space-between;align-items:baseline;font:500 clamp(2rem,6vw,3.4rem)/1 var(--serif);color:var(--brass2)}
+.life .yrs small{font:400 1rem var(--serif);color:var(--bone);text-align:center}
+.life .ln{position:relative;height:2px;background:var(--brass2);margin:18px 6px 0}
+.life .ln i{position:absolute;top:-6px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--bone);border:3px solid var(--ink);box-shadow:0 0 0 1px var(--brass2)}
+.life .ln i.s{width:3px;height:14px;border:0;border-radius:0;background:#8fc9ad;box-shadow:none;margin-left:-1px;top:-14px}
+
+.treebox{overflow:auto;border:1px solid rgba(185,154,91,.4);border-radius:12px;background:#090d0b;padding:18px}
+.tcan{position:relative}
+.tcan svg{position:absolute;left:0;top:0}
+.tb{position:absolute;display:flex;flex-direction:column;justify-content:center;background:#161f1a;border:1px solid #33413a;border-left:4px solid var(--brass2);border-radius:3px;padding:3px 9px;text-decoration:none;color:var(--bone);font:500 .82rem/1.25 var(--serif);overflow:hidden;white-space:nowrap}
+.tb.m{border-left-color:var(--bone)}
+.tb.none{border-style:dashed;border-left-style:dashed;border-color:#33413a;color:#77827a;background:transparent;font-family:var(--sans);font-size:.76rem}
+.tb .y{font:400 .68rem var(--mono);color:#9fb0a4}
+.tb:hover{background:#1f2b25}
+.legend{display:flex;gap:6px 20px;flex-wrap:wrap;font-size:.84rem;color:#cfd3cb;margin:14px 0}
+.legend i{display:inline-block;width:26px;border-top:2px solid var(--brass2);vertical-align:middle;margin-right:7px}
+.legend i.c{border-top-style:dashed}.legend i.d{border-top-style:dotted}
+.legend b{display:inline-block;width:11px;height:11px;border-radius:2px;background:var(--brass2);margin-right:7px;vertical-align:middle}
+.legend b.m{background:var(--bone)}
+.dsel{background:var(--ink3);color:var(--bone);border:1px solid #3a463f;border-radius:999px;padding:8px 14px;font:inherit;width:auto}
+
+.fan{display:block;width:100%;max-width:1000px;margin:10px auto 0}
+.fan a text{font:500 15px var(--sans);fill:#e9e6dc}
+.map{width:100%;display:block;border:1px solid rgba(185,154,91,.4);border-radius:12px;background:#0a100d}
+.ph{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.ph figure{margin:0;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:10px}
+.ph img{width:100%;border-radius:5px;display:block;border:1px solid var(--line)}
+.ph .ext{aspect-ratio:4/3;border-radius:5px;background:linear-gradient(160deg,#254535,#16261e);display:grid;place-items:center;color:var(--brass2);font:italic 500 1.1rem var(--serif);text-align:center;padding:14px}
+.ph figcaption{padding:10px 4px 2px}
+.dec{font:500 1.6rem var(--serif);color:var(--brass);margin:26px 0 4px}
+.drop{border:2px dashed var(--brass);border-radius:14px;padding:30px 18px;text-align:center;background:rgba(185,154,91,.08)}
+.drop.on{background:rgba(185,154,91,.25)}
+.thumbs{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.thumbs img,.thumbs span{width:74px;height:74px;object-fit:cover;border-radius:6px;border:1px solid var(--line);display:grid;place-items:center;font-size:.7rem;background:#fff;text-align:center;padding:3px;overflow:hidden}
+footer{background:var(--ink);color:#9aa39a;border-top:1px solid rgba(185,154,91,.35);font-size:.85rem}
+footer .wrap{padding:22px}
+footer a{color:var(--brass2)}
+@media (max-width:820px){.phead{grid-template-columns:1fr;gap:22px}.frame{max-width:180px}header.top .tools input[type=search]{width:120px}.hide{display:none}.wrap{padding:32px 16px}.dark .wrap{padding:40px 16px}.bar{padding:6px 12px}}
+@media print{header.top,footer,.noprint,.rings{display:none!important}.dark{background:#fff!important;color:#000}.dark h1,.dark p,.lead,.dates{color:#000!important}body{background:#fff}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="bar"><a class="brand" href="#/" id="brand">Family Archive</a><nav id="nav" aria-label="Sections"></nav><div class="tools noprint" id="tools"></div></div></header>
+<main id="main" tabindex="-1"></main>
+<footer><div class="wrap" id="foot"></div></footer>
+<script id="archive-data" type="application/json"></script>
+<script>
+(function(){
+'use strict';
+var PRISTINE='<!doctype html>\n'+document.documentElement.outerHTML;
+var MAP=%%BASEMAP%%;
+var D=null,P={},S={},KIDS={},PARS={},UNI={},ANC={},PL={},HOSTED=null,after=null,LOCKED=null;
+var $=function(s){return document.querySelector(s)};
+var MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
+var GRADES={A:'Verified from an original record',B:'Strongly supported',C:'Probable',D:'Family memory, not yet checked',E:'Unproven lead'};
+var SEEN={image:'Original record read',index:'Index or transcript only',compiled:'Compiled tree or memorial',family:'Family knowledge',book:'Published book or newspaper'};
+
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function arr(x){return Array.isArray(x)?x:[]}
+function okUrl(u){return typeof u==='string'&&/^https?:\/\//i.test(u)}
+function okImg(u){return typeof u==='string'&&(/^data:image\/(png|jpe?g|webp|gif);base64,/i.test(u)||(/^[\w.\-\/ %]+\.(png|jpe?g|webp|gif)$/i.test(u)&&u.indexOf('..')<0))}
+function fmt(s){if(!s)return'';s=String(s);var m=s.match(/^(\d{4})-(\d{2})-(\d{2})$/);if(m)return(+m[3])+' '+MONTHS[+m[2]-1]+' '+m[1];m=s.match(/^(\d{4})-(\d{2})$/);if(m)return MONTHS[+m[2]-1]+' '+m[1];return s}
+function yr(s){var m=String(s||'').match(/\d{4}/);return m?+m[0]:null}
+function ev(p,k){var e=p&&p[k];if(!e)return{};if(typeof e==='string')return{date:e};return e}
+function span(p){if(p.living)return'Living';var b=yr(ev(p,'born').date),d=yr(ev(p,'died').date);if(!b&&!d)return'';return(b||'?')+'–'+(d||'?')}
+function badge(g){g=GRADES[g]?g:'E';return'<span class="g g'+g+'" title="'+esc(GRADES[g])+'">'+g+'<span class="sr"> '+esc(GRADES[g])+'</span></span>'}
+function plink(id,withSpan){var p=P[id];if(!p)return'<span class="mut">Unknown</span>';return'<a class="pname" href="#/person/'+encodeURIComponent(id)+'">'+esc(p.name)+'</a>'+(withSpan&&span(p)?' <span class="mut small">'+esc(span(p))+'</span>':'')}
+function refs(ids){return arr(ids).filter(function(i){return S[i]}).map(function(i){return'<sup><a href="#/source/'+encodeURIComponent(i)+'" title="'+esc(S[i].title)+'">['+S[i]._n+']</a></sup>'}).join('')}
+function ord(n){var s=['th','st','nd','rd'],v=n%100;return n+(s[(v-20)%10]||s[v]||s[0])}
+function gold(s){return esc(s).replace(/\*([^*]+)\*/g,'<em class="b">$1</em>')}
+function initials(n){var w=String(n).replace(/[^\p{L}\s]/gu,'').split(/\s+/).filter(Boolean);return((w[0]||'?').charAt(0)+(w.length>1?w[w.length-1].charAt(0):'')).toUpperCase()}
+
+function load(d){
+  if(!d||typeof d!=='object'||!Array.isArray(d.people))throw new Error('This file is not a family archive: it has no "people" list.');
+  D=d;P={};S={};KIDS={};PARS={};UNI={};PL={};
+  ['parents','unions','sources','media','stories','questions','changelog','places'].forEach(function(k){D[k]=arr(D[k])});
+  D.meta=D.meta||{};
+  D.people.forEach(function(p){if(p&&p.id){P[p.id]=p;p.facts=arr(p.facts)}});
+  D.sources.forEach(function(s,i){if(s&&s.id){s._n=i+1;S[s.id]=s}});
+  D.parents.forEach(function(x){if(P[x.child]&&P[x.parent]){(PARS[x.child]=PARS[x.child]||[]).push(x);(KIDS[x.parent]=KIDS[x.parent]||[]).push(x)}});
+  D.unions.forEach(function(u){if(P[u.a]&&P[u.b]){(UNI[u.a]=UNI[u.a]||[]).push(u);(UNI[u.b]=UNI[u.b]||[]).push(u)}});
+  D.places.forEach(function(x){if(x&&x.name&&isFinite(x.lat)&&isFinite(x.lon)&&Math.abs(x.lat)<=90&&Math.abs(x.lon)<=180)PL[x.name]=x});
+  if(!P[D.meta.root])D.meta.root=D.people[0]&&D.people[0].id;
+  ANC=ancestors(D.meta.root);
+  var t=D.meta.title||'Family Archive',m=t.match(/^The\s+(\S+)\s+(.+)$/);
+  document.title=t;$('#brand').innerHTML=m?'<em>'+esc(m[1])+'</em> '+esc(m[2]):esc(t);
+  route();
+}
+function ancestors(id){var m={},q=[[id,0]];while(q.length){var c=q.shift();if(!c[0]||m[c[0]]!=null)continue;m[c[0]]=c[1];arr(PARS[c[0]]).forEach(function(x){q.push([x.parent,c[1]+1])})}return m}
+function sx(p,m,f,n){return p.sex==='M'?m:p.sex==='F'?f:n}
+function nearest(id){var a=ancestors(id),best=null,k;for(k in a){if(ANC[k]!=null){var t=ANC[k]+a[k];if(!best||t<best.t)best={t:t,d1:ANC[k],d2:a[k]}}}return best}
+function relation(id){
+  var root=D.meta.root,p=P[id];if(!p||!P[root])return'';if(id===root)return'Home person of this archive';
+  var b=nearest(id);if(b)return blood(p,b.d1,b.d2);
+  var us=arr(UNI[id]);for(var i=0;i<us.length;i++){var o=us[i].a===id?us[i].b:us[i].a;if(o===root)return sx(p,'Husband','Wife','Spouse');var bb=nearest(o);if(bb)return sx(p,'Husband','Wife','Spouse')+' of '+lc(blood(P[o],bb.d1,bb.d2))}
+  return'';
+}
+function lc(s){return s.charAt(0).toLowerCase()+s.slice(1)}
+function greats(n,base){if(n<=0)return base;if(n===1)return'Great-'+lc(base);return ord(n)+' great-'+lc(base)}
+function blood(p,d1,d2){
+  if(d2===0){if(d1===1)return sx(p,'Father','Mother','Parent');return greats(d1-2,sx(p,'Grandfather','Grandmother','Grandparent'))}
+  if(d1===0){if(d2===1)return sx(p,'Son','Daughter','Child');return greats(d2-2,sx(p,'Grandson','Granddaughter','Grandchild'))}
+  if(d1===1&&d2===1)return sx(p,'Brother','Sister','Sibling');
+  if(d2===1)return greats(d1-2,sx(p,'Uncle','Aunt','Uncle or aunt'));
+  if(d1===1)return greats(d2-2,sx(p,'Nephew','Niece','Nephew or niece'));
+  var deg=Math.min(d1,d2)-1,rem=Math.abs(d1-d2);
+  return ord(deg)+' cousin'+(rem?(rem===1?' once removed':rem===2?' twice removed':' '+rem+' times removed'):'');
+}
+function rootFirst(){var r=P[D.meta.root];return r?String(r.name).split(' ')[0]:''}
+function relLine(id){var r=relation(id);if(!r)return'';if(id===D.meta.root)return r;return rootFirst()+'’s '+lc(r)}
+function pedigree(id,G){var cells=[[id]],links=[[null]],g,i;for(g=1;g<G;g++){cells[g]=[];links[g]=[];for(i=0;i<cells[g-1].length;i++){var c=cells[g-1][i],f=null,m=null;if(c)arr(PARS[c]).forEach(function(x){var q=P[x.parent];if(q.sex==='F'&&!m)m=x;else if(!f)f=x;else if(!m)m=x});cells[g].push(f?f.parent:null,m?m.parent:null);links[g].push(f,m)}}return{cells:cells,links:links}}
+function dash(g){return g==='C'?' stroke-dasharray="7 5"':(g==='D'||g==='E')?' stroke-dasharray="2 5"':''}
+
+var PAGES=[['','Discover'],['people','Family'],['tree','Tree'],['atlas','Atlas'],['timeline','Timeline'],['photos','Photos'],['stories','Stories'],['sources','Records'],['questions','Research'],['about','About']];
+function chrome(){var cur=(location.hash.replace(/^#\/?/,'').split('/')[0])||'';if(cur==='person')cur='people';if(cur==='source')cur='sources';
+  $('#nav').innerHTML=PAGES.filter(function(x){return x[0]!=='stories'||D.stories.length}).map(function(x){return'<a href="#/'+x[0]+'"'+(x[0]===cur?' aria-current="page"':'')+'>'+x[1]+'</a>'}).join('');
+  if(!$('#gs')){$('#tools').innerHTML='<label class="sr" for="gs">Search the archive</label><input id="gs" type="search" placeholder="Search"><a class="pill gold" href="#/add">Add to the archive</a>';
+    $('#gs').oninput=function(){var v=this.value;if(location.hash.indexOf('#/people')!==0){after2=v;location.hash='#/people'}else{var q=$('#q');if(q){q.value=v;q.oninput()}}}}
+  $('#foot').innerHTML=esc(D.meta.title||'Family Archive')+(D.meta.updated?' · Updated '+esc(fmt(D.meta.updated)):'')+' · Private family research. Details of living people are hidden. <a href="#/about">How to read this archive</a>'}
+var after2=null;
+function route(){if(!D)return LOCKED?unlock():welcome();var h=decodeURIComponent(location.hash.replace(/^#\/?/,'')).split('/'),v=h[0]||'',fn={'':home,people:people,person:person,tree:tree,atlas:atlas,places:atlas,timeline:timeline,photos:photos,stories:stories,sources:sources,source:source,questions:questions,about:about,add:add}[v]||home;chrome();$('#main').innerHTML=fn(h[1]);var a=after;after=null;if(a)a();window.scrollTo(0,0)}
+function hero(eyebrow,title,lead,extra,cls){return'<section class="dark '+(cls||'')+'"><div class="wrap">'+(eyebrow?'<div class="eyebrow">'+esc(eyebrow)+'</div>':'')+'<h1>'+title+'</h1>'+(lead?'<p class="lead">'+lead+'</p>':'')+(extra||'')+'</div></section>'}
+function light(html){return'<section class="light"><div class="wrap">'+html+'</div></section>'}
+function rings(){var s='<svg class="rings" viewBox="0 0 1000 1000" aria-hidden="true"><defs><radialGradient id="rg" cx="62%" cy="62%" r="30%"><stop offset="0" stop-color="#b99a5b" stop-opacity=".55"/><stop offset="1" stop-color="#b99a5b" stop-opacity="0"/></radialGradient></defs><rect width="1000" height="1000" fill="url(#rg)"/><g fill="none" stroke="#b99a5b" stroke-width="1.3" opacity=".7">',i;for(i=1;i<=7;i++)s+='<circle cx="500" cy="500" r="'+(i*68-22)+'"/>';for(i=0;i<28;i++){var a=i*Math.PI/14;s+='<line x1="'+(500+46*Math.cos(a)).toFixed(1)+'" y1="'+(500+46*Math.sin(a)).toFixed(1)+'" x2="'+(500+700*Math.cos(a)).toFixed(1)+'" y2="'+(500+700*Math.sin(a)).toFixed(1)+'"'+(i%2?' stroke-dasharray="6 7" opacity=".6"':'')+'/>'}return s+'</g></svg>'}
+
+function countGrades(){var c={A:0,B:0,C:0,D:0,E:0},add=function(g){c[GRADES[g]?g:'E']++};D.people.forEach(function(p){if(!p.living)p.facts.forEach(function(f){add(f.grade)})});D.parents.forEach(function(x){add(x.grade)});D.unions.forEach(function(x){add(x.grade)});return c}
+function fan(root){
+  var G=1,k;for(k in ANC)G=Math.max(G,ANC[k]+1);G=Math.min(G,7);if(G<2)return'';
+  var pd=pedigree(root,G),cx=500,cy=505,r0=0,step=455/(G-1),pos=[],g,i,s='<svg class="fan" viewBox="0 0 1000 540" role="img" aria-label="Fan chart of ancestors"><g fill="none" stroke="#2c3a32" stroke-width="1">';
+  for(g=1;g<G;g++)s+='<path d="M'+(cx-g*step)+' '+cy+'A'+(g*step)+' '+(g*step)+' 0 0 1 '+(cx+g*step)+' '+cy+'"/>';
+  s+='</g><g fill="none" stroke="#8d7a4d" stroke-width="1.4">';
+  for(g=0;g<G;g++){pos[g]=[];for(i=0;i<pd.cells[g].length;i++){var th=Math.PI-Math.PI*(i+.5)/pd.cells[g].length,r=g*step;pos[g][i]=[cx+r*Math.cos(th),cy-r*Math.sin(th)];
+    if(g>0&&pd.cells[g][i]){var a=pos[g-1][Math.floor(i/2)],b=pos[g][i],mr=(g-.5)*step,mt=(th+(Math.PI-Math.PI*(Math.floor(i/2)+.5)/pd.cells[g-1].length))/2;s+='<path d="M'+a[0].toFixed(1)+' '+a[1].toFixed(1)+'Q'+(cx+mr*Math.cos(mt)).toFixed(1)+' '+(cy-mr*Math.sin(mt)).toFixed(1)+' '+b[0].toFixed(1)+' '+b[1].toFixed(1)+'"'+dash(pd.links[g][i]&&pd.links[g][i].grade)+'/>'}}}
+  s+='</g>';
+  for(g=0;g<G;g++)for(i=0;i<pd.cells[g].length;i++){var id=pd.cells[g][i];if(!id)continue;var p=P[id],q=pos[g][i],rad=g===0?11:g<3?8:g<5?5.5:4,side=g===0||i<pd.cells[g].length/2;
+    s+='<a href="#/person/'+encodeURIComponent(id)+'"><title>'+esc(p.name)+(span(p)?' · '+esc(span(p)):'')+'</title><circle cx="'+q[0].toFixed(1)+'" cy="'+q[1].toFixed(1)+'" r="'+(rad+6)+'" fill="'+(side?'#dcc592':'#f5f1e6')+'" opacity=".13"/><circle cx="'+q[0].toFixed(1)+'" cy="'+q[1].toFixed(1)+'" r="'+rad+'" fill="'+(side?'#dcc592':'#f5f1e6')+'"/>'+(g<3?'<text x="'+q[0].toFixed(1)+'" y="'+(q[1]-rad-9).toFixed(1)+'" text-anchor="middle">'+esc(String(p.name).split(' ')[0])+'</text>':'')+'</a>'}
+  return s+'</svg>';
+}
+function home(){
+  var r=P[D.meta.root],c=countGrades(),tot=c.A+c.B+c.C+c.D+c.E||1,gens=0,k,n=0;for(k in ANC){gens=Math.max(gens,ANC[k]);n++}n--;
+  var open=D.questions.filter(function(q){return q.status!=='answered'}).length,best=null;
+  for(k in ANC){var p=P[k];if(p&&!p.living&&ANC[k]>0&&(!best||p.facts.length>best.facts.length))best=p}
+  var words=['No','One','Two','Three','Four','Five','Six','Seven','Eight','Nine','Ten','Eleven','Twelve'];
+  var h='<section class="dark home">'+rings()+'<div class="wrap" style="padding-top:clamp(50px,9vw,120px);padding-bottom:clamp(40px,6vw,80px)"><div class="eyebrow">'+esc(D.meta.subtitle||D.meta.title||'A family archive')+'</div><h1>'+gold(D.meta.headline||'They came before us. *We remember.*')+'</h1>'+(D.meta.intro?'<p class="lead">'+esc(D.meta.intro)+'</p>':'')+(best?'<p>Among them&nbsp; <a class="pname" style="font:italic 500 1.15rem var(--serif)" href="#/person/'+encodeURIComponent(best.id)+'">'+esc(best.name)+(span(best)?', '+esc(span(best).replace('–',' to ')):'')+'</a></p>':'')+(D.meta.note?'<p class="note small">'+esc(D.meta.note)+'</p>':'')+'<p class="row noprint" style="margin-top:26px"><a class="pill gold big" href="#/tree">Explore the family tree</a><a class="pill big" href="#/people">Meet the family</a></p></div></section>';
+  if(gens>0)h+='<section class="dark" style="border-top:1px solid rgba(185,154,91,.3)"><div class="wrap"><h1 style="font-size:clamp(2rem,5vw,3.6rem);max-width:14ch">'+(words[gens+1]||gens+1)+' generations stand behind '+(r&&r.living?'you':esc(rootFirst()))+'</h1><p style="max-width:34em">Each light is one of '+n+' ancestor'+(n===1?'':'s')+' the archive can name. Gold lights are the father’s side, pale lights the mother’s. Select any light to meet that person.</p>'+fan(D.meta.root)+'</div></section>';
+  var b='<div class="grid"><div class="card"><div class="stat">'+D.people.length+'</div>people</div><div class="card"><div class="stat">'+(gens+1)+'</div>generations traced</div><div class="card"><div class="stat">'+D.sources.length+'</div>records and sources</div><div class="card"><div class="stat">'+Math.round(100*(c.A+c.B)/tot)+'%</div>of facts verified or strongly supported</div></div>';
+  if(r)b+='<h2>Start here</h2><div class="card"><div class="eyebrow">Home person</div><h3 style="margin:.3em 0">'+plink(r.id)+'</h3><p class="mut" style="margin:0">Every relationship in this archive is described from '+esc(rootFirst())+'’s point of view.</p></div>';
+  b+='<h2>How sure are we?</h2><div class="card"><div class="bars">'+['A','B','C','D','E'].map(function(g){return badge(g)+'<div><div class="small">'+esc(GRADES[g])+'</div><div class="barw"><i class="g'+g+'" style="width:'+(100*c[g]/tot)+'%"></i></div></div><div class="small mut">'+c[g]+'</div>'}).join('')+'</div></div>';
+  if(D.changelog.length)b+='<h2>Latest discoveries</h2><ul class="plain">'+D.changelog.slice(0,5).map(function(x){return'<li><span class="mut small">'+esc(fmt(x.date))+'</span><br>'+esc(x.text)+'</li>'}).join('')+'</ul>';
+  if(open)b+='<p><a href="#/questions">'+open+' open question'+(open>1?'s':'')+' still being researched →</a></p>';
+  b+='<h2>Do you have a photograph or a memory?</h2><div class="card"><p style="margin-top:0">Old photographs, letters, certificates and stories all belong here. Add one and it will be sorted into the right place in the family.</p><a class="btn" href="#/add">Add to the archive</a></div>';
+  return h+light(b);
+}
+function people(){
+  after=function(){var q=$('#q'),draw=function(){var t=q.value.trim().toLowerCase(),list=D.people.filter(function(p){if(!t)return true;var s=[p.name].concat(arr(p.alt));if(!p.living)s.push(ev(p,'born').place,ev(p,'died').place);return s.join(' ').toLowerCase().indexOf(t)>=0}).sort(function(a,b){return String(a.name).localeCompare(String(b.name))});
+    $('#qc').textContent=list.length+' of '+D.people.length;
+    $('#plist').innerHTML='<table><thead><tr><th>Name</th><th>Life</th><th class="hide">Relationship</th><th class="hide">Born</th></tr></thead><tbody>'+list.map(function(p){return'<tr><td>'+plink(p.id)+'</td><td>'+esc(span(p))+'</td><td class="hide small">'+esc(relLine(p.id))+'</td><td class="hide small">'+(p.living?'':esc(ev(p,'born').place||''))+'</td></tr>'}).join('')+'</tbody></table>'};q.oninput=draw;if(after2!=null){q.value=after2;after2=null}else if($('#gs'))q.value=$('#gs').value;draw()};
+  return hero('Family','The <em class="b">People</em>','Everyone the archive can name, living and remembered.')+light('<p class="row noprint"><input type="search" id="q" placeholder="Search by name or place" aria-label="Search people" style="flex:1 1 240px"><span class="mut small" id="qc"></span></p><div id="plist"></div>');
+}
+function lifebar(p,id){
+  var b=yr(ev(p,'born').date),d=yr(ev(p,'died').date);if(!b||!d||d<=b)return'';
+  var pts=[],add=function(y,t){if(y&&y>=b&&y<=d)pts.push([y,t])};
+  arr(UNI[id]).forEach(function(u){var o=P[u.a===id?u.b:u.a];if(!o.living)add(yr(u.date),'Married '+o.name+', '+yr(u.date))});
+  arr(KIDS[id]).forEach(function(x){var k=P[x.child];if(!k.living)add(yr(ev(k,'born').date),k.name+' born, '+yr(ev(k,'born').date))});
+  return'<div class="life"><div class="yrs"><span>'+b+'</span><small>'+(d-b)+' years</small><span>'+d+'</span></div><div class="ln" role="img" aria-label="Life from '+b+' to '+d+'"><i style="left:0" title="Born '+b+'"></i>'+pts.map(function(x){return'<i class="s" style="left:'+(100*(x[0]-b)/(d-b)).toFixed(1)+'%" title="'+esc(x[1])+'"></i>'}).join('')+'<i style="left:100%" title="Died '+d+'"></i></div>'+(pts.length?'<p class="small mut" style="margin:14px 0 0;color:#a9b0a6">Each mark is a marriage or the birth of a child.</p>':'')+'</div>';
+}
+function person(id){
+  var p=P[id];if(!p)return hero('','Not found','<a href="#/people">Back to everyone</a>');
+  var pic=p.living?null:D.media.filter(function(m){return arr(m.people).indexOf(id)>=0&&okImg(m.data||m.file)})[0];
+  var pars=arr(PARS[id]),kids=arr(KIDS[id]),us=arr(UNI[id]),sib={},used={};
+  pars.forEach(function(x){arr(KIDS[x.parent]).forEach(function(k){if(k.child!==id)sib[k.child]=1})});
+  if(!p.living){p.facts.forEach(function(f){arr(f.sources).forEach(function(s){used[s]=1})});pars.concat(us).forEach(function(x){arr(x.sources).forEach(function(s){used[s]=1})})}
+  var ks=Object.keys(used).filter(function(s){return S[s]}),b=ev(p,'born'),d=ev(p,'died');
+  var h='<section class="dark"><div class="wrap"><p class="small" style="margin-top:0"><a href="#/people" style="color:#cfd3cb;text-decoration:none">People</a> ›</p><div class="phead"><div><div class="frame"><div class="in">'+(pic?'<img class="portrait" src="'+esc(pic.data||pic.file)+'" alt="'+esc(pic.title||p.name)+'">':'<span>'+esc(initials(p.name))+'</span>')+'</div></div>'+(!pic&&!p.living?'<p class="small mut" style="text-align:center;margin:10px 0 0">No portrait yet. <a href="#/add/'+encodeURIComponent(id)+'">Have one?</a></p>':'')+'</div><div><div class="eyebrow rel">'+esc(relLine(id))+'</div><h1>'+esc(p.name)+'</h1>';
+  if(arr(p.alt).length&&!p.living)h+='<p class="small mut" style="margin:0 0 8px">Also recorded as '+esc(p.alt.join('; '))+'</p>';
+  if(p.living)h+='<p class="lead">Living. Dates and details of living people are kept out of this archive.</p>';
+  else{h+='<div class="dates">'+((b.date||b.place)?'<div>Born '+esc([fmt(b.date),b.place].filter(Boolean).join(', '))+'</div>':'')+((d.date||d.place)?'<div>Died '+esc([fmt(d.date),d.place].filter(Boolean).join(', '))+'</div>':'')+'</div>'+(p.bio?'<p class="lead">'+esc(p.bio)+'</p>':'')}
+  h+='<p class="row noprint" style="margin-top:18px"><a class="pill gold" href="#/tree/'+encodeURIComponent(id)+'">View in the family tree</a>'+(ks.length?'<a class="pill" href="#records">Records ('+ks.length+')</a>':'')+(p.living?'':'<a class="pill" href="#/add/'+encodeURIComponent(id)+'">Add a photo or memory</a>')+'</p></div></div></div></section>';
+  var c=p.living?'':lifebar(p,id);
+  c+='<h2>Family</h2><div class="grid">';
+  c+='<div class="card"><h3>Parents</h3>'+(pars.length?'<ul class="plain">'+pars.map(function(x){return'<li>'+badge(x.grade)+' '+plink(x.parent,1)+refs(x.sources)+(x.note?'<div class="small mut">'+esc(x.note)+'</div>':'')+'</li>'}).join('')+'</ul>':'<p class="mut" style="margin:0">Not yet known.</p>')+'</div>';
+  if(us.length)c+='<div class="card"><h3>Married or partnered</h3><ul class="plain">'+us.map(function(u){var o=u.a===id?u.b:u.a;return'<li>'+badge(u.grade)+' '+plink(o,1)+refs(u.sources)+((u.date||u.place)&&!(p.living||P[o].living)?'<div class="small">'+esc([fmt(u.date),u.place].filter(Boolean).join(', '))+'</div>':'')+(u.note?'<div class="small mut">'+esc(u.note)+'</div>':'')+'</li>'}).join('')+'</ul></div>';
+  if(kids.length)c+='<div class="card"><h3>Children</h3><ul class="plain">'+kids.map(function(x){return'<li>'+badge(x.grade)+' '+plink(x.child,1)+'</li>'}).join('')+'</ul></div>';
+  if(Object.keys(sib).length)c+='<div class="card"><h3>Brothers and sisters</h3><ul class="plain">'+Object.keys(sib).map(function(s){return'<li>'+plink(s,1)+'</li>'}).join('')+'</ul></div>';
+  c+='</div>';
+  if(!p.living){
+    if(p.facts.length)c+='<h2>What the records say</h2><table><thead><tr><th>Fact</th><th>Detail</th><th>How sure</th></tr></thead><tbody>'+p.facts.map(function(f){return'<tr><td><strong>'+esc(f.label)+'</strong></td><td>'+esc(f.text)+refs(f.sources)+'</td><td>'+badge(f.grade)+'</td></tr>'}).join('')+'</tbody></table>';
+    if(ks.length)c+='<h2 id="records">Records behind this life</h2><ul class="plain">'+ks.map(function(s){return'<li>'+srcLine(S[s])+'</li>'}).join('')+'</ul>';
+    var ms=D.media.filter(function(m){return arr(m.people).indexOf(id)>=0});if(ms.length)c+='<h2>Photographs and documents</h2><div class="ph">'+ms.map(fig).join('')+'</div>';
+    var st=D.stories.filter(function(s){return arr(s.people).indexOf(id)>=0});if(st.length)c+='<h2>Stories</h2><ul class="plain">'+st.map(function(s){return'<li><a href="#/stories">'+esc(s.title)+'</a></li>'}).join('')+'</ul>'}
+  var qs=D.questions.filter(function(q){return arr(q.people).indexOf(id)>=0&&q.status!=='answered'});if(qs.length)c+='<h2>Still to find out</h2><ul class="plain">'+qs.map(function(q){return'<li>'+esc(q.text)+'</li>'}).join('')+'</ul>';
+  return h+light(c);
+}
+function seenTag(s){return'<span class="tag">'+esc(SEEN[s.seen]||'Source')+'</span>'}
+function srcLine(s){return'<a href="#/source/'+encodeURIComponent(s.id)+'"><strong>['+s._n+'] '+esc(s.title)+'</strong></a> '+seenTag(s)+'<div class="small mut">'+esc([s.repository,s.date&&fmt(s.date)].filter(Boolean).join(' · '))+'</div>'}
+function fig(m){var img=okImg(m.data||m.file)?'<img loading="lazy" src="'+esc(m.data||m.file)+'" alt="'+esc(m.title||'')+'">':'<div class="ext">'+esc(m.title||'Held at its source')+'</div>';return'<figure>'+img+'<figcaption><strong>'+esc(m.title||'')+'</strong>'+(m.date?' <span class="mut small">'+esc(fmt(m.date))+'</span>':'')+(m.caption?'<div class="small">'+esc(m.caption)+'</div>':'')+(arr(m.people).length?'<div class="small">'+m.people.filter(function(i){return P[i]}).map(function(i){return plink(i)}).join(', ')+'</div>':'')+(m.credit?'<div class="small mut">'+esc(m.credit)+'</div>':'')+(okUrl(m.url)?'<div class="small"><a href="'+esc(m.url)+'" target="_blank" rel="noopener noreferrer">View at the original source ↗</a></div>':'')+'</figcaption></figure>'}
+function tree(id,gsel){
+  id=P[id]?id:D.meta.root;var G=Math.min(6,Math.max(3,+gsel||5)),pd=pedigree(id,G),bw=216,bh=40,gap=64,rows=Math.pow(2,G-1),rh=44,H=rows*rh,W=G*bw+(G-1)*gap,g,i,pos=[],svg='',boxes='';
+  for(g=0;g<G;g++){pos[g]=[];var n=pd.cells[g].length;for(i=0;i<n;i++){var x=g*(bw+gap),y=(i+.5)*H/n;pos[g][i]=[x,y];var pid=pd.cells[g][i],par=g>0?pd.cells[g-1][Math.floor(i/2)]:null;
+    if(g>0&&par){var a=pos[g-1][Math.floor(i/2)],mx=a[0]+bw+gap/2;svg+='<path d="M'+(a[0]+bw)+' '+a[1]+'H'+mx+'V'+y+'H'+x+'" fill="none" stroke="'+(pid?'#b99a5b':'#33413a')+'" stroke-width="1.4"'+(pid?dash(pd.links[g][i].grade):' stroke-dasharray="2 5"')+'/>'}
+    var st='left:'+x+'px;top:'+(y-bh/2)+'px;width:'+bw+'px;height:'+bh+'px';
+    if(pid){var p=P[pid];boxes+='<a class="tb'+(g>0&&i>=n/2?' m':'')+'" style="'+st+'" href="#/'+(g===0?'person':'tree')+'/'+encodeURIComponent(pid)+(g===0?'':'/'+G)+'" title="'+esc(p.name)+'"><span>'+esc(p.name)+'</span><span class="y">'+esc(span(p))+'</span></a>'}
+    else if(g>0&&par)boxes+='<div class="tb none" style="'+st+'">Not yet known</div>'}}
+  var kids=arr(KIDS[id]),us=arr(UNI[id]);
+  var ctl='<p class="row noprint" style="margin-top:18px"><label class="sr" for="tg">Generations</label><span class="mut">Generations</span><select id="tg" class="dsel">'+[3,4,5,6].map(function(n){return'<option'+(n===G?' selected':'')+'>'+n+'</option>'}).join('')+'</select>'+(id!==D.meta.root?'<a class="pill" href="#/tree">Centre on '+esc(rootFirst())+'</a>':'')+'</p>'+((kids.length||us.length)?'<p class="small">'+(us.length?'Married: '+us.map(function(u){var o=u.a===id?u.b:u.a;return'<a href="#/tree/'+encodeURIComponent(o)+'">'+esc(P[o].name)+'</a>'}).join(', ')+'. ':'')+(kids.length?'Children: '+kids.map(function(x){return'<a href="#/tree/'+encodeURIComponent(x.child)+'">'+esc(P[x.child].name)+'</a>'}).join(', ')+'.':'')+'</p>':'')+'<div class="legend"><span><i></i>Proved or strongly supported (A, B)</span><span><i class="c"></i>Probable (C)</span><span><i class="d"></i>Family memory or unproven (D, E)</span><span><b></b>Father’s side</span><span><b class="m"></b>Mother’s side</span></div>';
+  after=function(){var s=$('#tg');if(s)s.onchange=function(){location.hash='#/tree/'+encodeURIComponent(id)+'/'+s.value}};
+  return'<section class="dark"><div class="wrap" style="max-width:1320px"><div class="eyebrow">Family</div><h1>The Family <em class="b">Tree</em></h1><p style="max-width:44em">Centred on '+plink(id)+'. Select a person to see their own ancestors, or the first box to open their page. Scroll sideways to see every generation.</p>'+ctl+'<div class="treebox" tabindex="0" aria-label="Ancestor chart, scroll to see more"><div class="tcan" style="width:'+W+'px;height:'+H+'px"><svg width="'+W+'" height="'+H+'" aria-hidden="true">'+svg+'</svg>'+boxes+'</div></div></div></section>';
+}
+function events(){var m={},add=function(pl,t,pid){if(!pl)return;(m[pl]=m[pl]||[]).push(t)};
+  D.people.forEach(function(p){if(p.living)return;var b=ev(p,'born'),d=ev(p,'died');add(b.place,plink(p.id)+' <span class="mut small">born'+(yr(b.date)?' '+yr(b.date):'')+'</span>');add(d.place,plink(p.id)+' <span class="mut small">died'+(yr(d.date)?' '+yr(d.date):'')+'</span>')});
+  D.unions.forEach(function(u){if(P[u.a]&&P[u.b]&&!P[u.a].living&&!P[u.b].living)add(u.place,plink(u.a)+' and '+plink(u.b)+' <span class="mut small">married'+(yr(u.date)?' '+yr(u.date):'')+'</span>')});return m}
+function atlas(){
+  var m=events(),ks=Object.keys(m).sort(function(a,b){return m[b].length-m[a].length||a.localeCompare(b)}),on=ks.filter(function(k){return PL[k]}),svg='';
+  if(on.length){var X=function(lon){return(lon+180)*MAP.w/360},Y=function(lat){return(90-lat)*MAP.h/180},x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;
+    on.forEach(function(k){var x=X(PL[k].lon),y=Y(PL[k].lat);x0=Math.min(x0,x);x1=Math.max(x1,x);y0=Math.min(y0,y);y1=Math.max(y1,y)});
+    var w=Math.max(x1-x0,90)*1.5,hh=Math.max(y1-y0,50)*1.6;if(w/hh<1.9)w=hh*1.9;else hh=w/1.9;var vx=(x0+x1)/2-w/2,vy=(y0+y1)/2-hh/2,u=w/1000;
+    svg='<svg class="map" viewBox="'+vx.toFixed(1)+' '+vy.toFixed(1)+' '+w.toFixed(1)+' '+hh.toFixed(1)+'" role="img" aria-label="Map of family places"><path d="'+MAP.land+'" fill="#1a2620" stroke="#3d4d43" stroke-width="'+(1.1*u).toFixed(2)+'" stroke-linejoin="round"/>'+(w<520?'<path d="'+MAP.states+'" fill="none" stroke="#2d3a33" stroke-width="'+(.8*u).toFixed(2)+'"/>':'');
+    var boxes=[],labels='';on.forEach(function(k,i){var x=X(PL[k].lon),y=Y(PL[k].lat),r=(7+3*Math.log(m[k].length))*u,nm=k.split(',')[0],bx=[x+r*1.5,y-9*u,x+r*1.5+nm.length*8.6*u,y+9*u],show=!boxes.some(function(b){return bx[0]<b[2]&&bx[2]>b[0]&&bx[1]<b[3]&&bx[3]>b[1]});if(show)boxes.push(bx);svg+='<a href="#pl'+ks.indexOf(k)+'"><title>'+esc(k)+' · '+m[k].length+' event'+(m[k].length>1?'s':'')+'</title><circle cx="'+x.toFixed(2)+'" cy="'+y.toFixed(2)+'" r="'+(r*2.1).toFixed(2)+'" fill="#dcc592" opacity=".16"/><circle cx="'+x.toFixed(2)+'" cy="'+y.toFixed(2)+'" r="'+r.toFixed(2)+'" fill="#dcc592" stroke="#0d1210" stroke-width="'+(1.5*u).toFixed(2)+'"/>'+'</a>';if(show)labels+='<text x="'+(x+r*1.5).toFixed(2)+'" y="'+(y+5*u).toFixed(2)+'" font-size="'+(15*u).toFixed(2)+'" fill="#f5f1e6" font-family="sans-serif" paint-order="stroke" stroke="#0d1210" stroke-width="'+(4*u).toFixed(2)+'" pointer-events="none">'+esc(nm)+'</text>'});
+    svg+=labels+'</svg>'}
+  var cards=ks.length?'<div class="grid">'+ks.map(function(k,i){return'<div class="card" id="pl'+i+'"><h3>'+esc(k)+'</h3>'+(PL[k]?'':'<div class="small mut">Not yet placed on the map</div>')+'<ul class="plain">'+m[k].map(function(t){return'<li>'+t+'</li>'}).join('')+'</ul></div>'}).join('')+'</div>':'<p class="mut">No places recorded yet.</p>';
+  return'<section class="dark"><div class="wrap"><div class="eyebrow">History</div><h1>The Family <em class="b">Atlas</em></h1><p style="max-width:40em">Where the family was born, married and died. Each light is a place; larger lights hold more of the story.</p>'+svg+'</div></section>'+light(cards);
+}
+function timeline(){
+  var e=[];D.people.forEach(function(p){if(p.living)return;var b=ev(p,'born'),d=ev(p,'died');if(yr(b.date))e.push([b.date,plink(p.id)+' was born'+(b.place?' in '+esc(b.place):'')]);if(yr(d.date))e.push([d.date,plink(p.id)+' died'+(d.place?' in '+esc(d.place):'')])});
+  D.unions.forEach(function(u){if(yr(u.date)&&P[u.a]&&P[u.b]&&!P[u.a].living&&!P[u.b].living)e.push([u.date,plink(u.a)+' and '+plink(u.b)+' married'+(u.place?' in '+esc(u.place):'')])});
+  arr(D.meta.events).forEach(function(x){if(yr(x.date))e.push([x.date,'<em class="mut">'+esc(x.text)+'</em>'])});
+  e.sort(function(a,b){return String(a[0]).localeCompare(String(b[0]))});
+  var h='',dec=null;if(!e.length)h='<p class="mut">No dated events yet.</p>';
+  e.forEach(function(x){var d=Math.floor(yr(x[0])/10)*10;if(d!==dec){if(dec!==null)h+='</ul>';h+='<div class="dec">'+d+'s</div><ul class="plain">';dec=d}h+='<li><span class="mut small" style="font-family:var(--mono)">'+esc(fmt(x[0]))+'</span> · '+x[1]+'</li>'});
+  return hero('History','The Family <em class="b">Timeline</em>','Births, marriages and deaths, set against the wider world.')+light(h+(e.length?'</ul>':''));
+}
+function photos(){return hero('Legacy','Faces Through <em class="b">Time</em>','Photographs and documents, each with its source and credit.','<p class="noprint"><a class="pill gold" href="#/add">Add a photograph</a></p>')+light(D.media.length?'<div class="ph">'+D.media.map(fig).join('')+'</div>':'<p class="mut">Nothing here yet. <a href="#/add">Add the first photograph.</a></p>')}
+function stories(){return hero('Legacy','Family <em class="b">Stories</em>','Short histories built from the records and from family memory.')+light(D.stories.map(function(s){return'<article class="card" style="margin-bottom:16px"><h2 style="margin-top:0">'+esc(s.title)+'</h2>'+String(s.text||'').split(/\n\s*\n/).map(function(t){return'<p style="max-width:66ch;font:400 1.08rem/1.65 var(--serif)">'+esc(t)+'</p>'}).join('')+'<p class="small" style="margin-bottom:0">'+arr(s.people).filter(function(i){return P[i]}).map(function(i){return plink(i)}).join(', ')+refs(s.sources)+'</p></article>'}).join(''))}
+function sources(){return hero('Archive','Records and <em class="b">Sources</em>','Every fact in this archive points to one of these. The label shows whether the original record was actually read.')+light('<ul class="plain">'+D.sources.map(function(s){return'<li>'+srcLine(s)+'</li>'}).join('')+'</ul>')}
+function source(id){
+  var s=S[id];if(!s)return hero('','Not found','');var who={};
+  D.people.forEach(function(p){if(p.living)return;p.facts.forEach(function(f){if(arr(f.sources).indexOf(id)>=0)who[p.id]=1})});
+  D.parents.forEach(function(x){if(arr(x.sources).indexOf(id)>=0){who[x.child]=1}});D.unions.forEach(function(u){if(arr(u.sources).indexOf(id)>=0){who[u.a]=1;who[u.b]=1}});
+  var h='<table><tbody>';
+  [['Held by',s.repository],['Date',fmt(s.date)],['Citation',s.citation],['What it says, and its limits',s.notes]].forEach(function(r){if(r[1])h+='<tr><th style="width:13em">'+r[0]+'</th><td>'+esc(r[1])+'</td></tr>'});
+  h+='</tbody></table>'+(okUrl(s.url)?'<p><a class="btn alt" href="'+esc(s.url)+'" target="_blank" rel="noopener noreferrer">Open the record ↗</a></p>':'');
+  var ks=Object.keys(who).filter(function(i){return P[i]});if(ks.length)h+='<h2>People this record supports</h2><ul class="plain">'+ks.map(function(i){return'<li>'+plink(i,1)+'</li>'}).join('')+'</ul>';
+  return'<section class="dark"><div class="wrap"><p class="small" style="margin-top:0"><a href="#/sources" style="color:#cfd3cb;text-decoration:none">Records</a> ›</p><h1 style="font-size:clamp(1.8rem,4vw,3rem)">'+esc(s.title)+'</h1><p><span class="pill" style="cursor:default">'+esc(SEEN[s.seen]||'Source')+'</span>'+(s.kind?' <span class="mut">'+esc(s.kind)+'</span>':'')+'</p></div></section>'+light(h);
+}
+function questions(){
+  var o=D.questions.filter(function(q){return q.status!=='answered'}),a=D.questions.filter(function(q){return q.status==='answered'}),li=function(q){return'<li>'+esc(q.text)+(q.next?'<div class="small mut">Next step: '+esc(q.next)+'</div>':'')+(arr(q.people).length?'<div class="small">'+q.people.filter(function(i){return P[i]}).map(function(i){return plink(i)}).join(', ')+'</div>':'')+'</li>'};
+  return hero('Research','Open <em class="b">Questions</em>','What the research has not yet been able to prove. If you know the answer, add it to the archive.','<p class="noprint"><a class="pill gold" href="#/add">I know something</a></p>')+light((o.length?'<ul class="plain">'+o.map(li).join('')+'</ul>':'<p class="mut">Nothing open right now.</p>')+(a.length?'<h2>Answered</h2><ul class="plain">'+a.map(li).join('')+'</ul>':''));
+}
+function about(){
+  after=function(){var a=$('#dl'),b=$('#dj'),k=$('#lkgo');if(a)a.onclick=function(){exportHtml()};if(b)b.onclick=function(){save(new Blob([JSON.stringify(clean(),null,2)],{type:'application/json'}),'archive.json')};
+    if(k)k.onclick=function(){var p1=$('#lk1').value,p2=$('#lk2').value,m=$('#lkmsg');if(!(window.crypto&&crypto.subtle)){m.textContent='This browser cannot lock files here. Open this page in Chrome, Safari, Edge or Firefox.';return}if(p1.length<10){m.textContent='Please use at least 10 characters.';return}if(p1!==p2){m.textContent='The two passwords do not match.';return}k.disabled=true;m.textContent='Locking…';lockData(p1).then(function(j){exportHtml(j,'index');m.style.color='#2f7d57';m.textContent='Saved as index.html. That file is the one to put on the web.';k.disabled=false;$('#lk1').value=$('#lk2').value=''}).catch(function(e){k.disabled=false;m.textContent='Could not lock the archive. '+e.message})}};
+  return hero('Archive','How to Read This <em class="b">Archive</em>','Each fact and each family link carries a letter showing how well it is supported.')+light('<div class="card"><table><tbody>'+['A','B','C','D','E'].map(function(g){return'<tr><td style="width:3em">'+badge(g)+'</td><td>'+esc(GRADES[g])+'</td></tr>'}).join('')+'</tbody></table><p class="small mut" style="margin-bottom:0">Small numbers like [3] open the record a fact came from. Details of living people are hidden.</p></div><h2 class="noprint">Keep or share this archive</h2><div class="card noprint"><p style="margin-top:0">This whole archive is one file. It works offline, and nothing in it is sent anywhere.</p><p class="row"><button class="btn" id="dl">Download as one file</button><button class="btn alt" id="dj">Download the data (archive.json)</button><button class="btn alt" onclick="window.print()">Print this page</button></p><p class="small mut" style="margin-bottom:0">Share the file only with people you trust: it holds your family’s history.</p></div><h2 class="noprint">Put it on the web, behind a password</h2><div class="card noprint" style="max-width:760px"><p style="margin-top:0">This makes a copy of the archive that is scrambled with a password you choose. Nobody can read it without the password, so the copy is safe to put on a free website and share as a link.</p><label for="lk1">Choose a family password</label><input id="lk1" type="password" autocomplete="new-password" minlength="10" style="max-width:340px"><label for="lk2">Type it again</label><input id="lk2" type="password" autocomplete="new-password" style="max-width:340px"><p class="small mut">Use at least 10 characters. Three or four unrelated words work well. There is no way to recover a forgotten password, but you can always make a new locked copy.</p><p class="row" style="margin-bottom:0"><button class="btn" id="lkgo">Download the locked copy</button><span id="lkmsg" role="status" class="small" style="color:#a5483d"></span></p></div><p class="small mut" style="margin-top:26px">Built with the Family Archive Kit. Typeface: Fraunces (SIL Open Font License). Map outlines: Natural Earth and US Census Bureau (public domain).</p>');
+}
+function clean(){return JSON.parse(JSON.stringify(D,function(k,v){return k==='_n'?undefined:v}))}
+function save(blob,name){var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},500)}
+function b64d(s){var b=atob(s),u=new Uint8Array(b.length),i;for(i=0;i<b.length;i++)u[i]=b.charCodeAt(i);return u}
+function kdf(pw,salt,iter){return crypto.subtle.importKey('raw',new TextEncoder().encode(pw),'PBKDF2',false,['deriveKey']).then(function(k){return crypto.subtle.deriveKey({name:'PBKDF2',salt:salt,iterations:iter,hash:'SHA-256'},k,{name:'AES-GCM',length:256},true,['encrypt','decrypt'])})}
+function lockData(pw){var salt=crypto.getRandomValues(new Uint8Array(16)),iv=crypto.getRandomValues(new Uint8Array(12)),iter=310000;return kdf(pw,salt,iter).then(function(k){return crypto.subtle.encrypt({name:'AES-GCM',iv:iv},k,new TextEncoder().encode(JSON.stringify(clean())))}).then(function(ct){return{locked:1,title:D.meta.title||'',kdf:'PBKDF2-SHA256',cipher:'AES-256-GCM',iter:iter,salt:b64(salt.buffer),iv:b64(iv.buffer),ct:b64(ct)}})}
+function unlock(msg){
+  var L=LOCKED,t=L.title||'Family Archive',kk='fa-key-'+L.salt,m=t.match(/^The\s+(\S+)\s+(.+)$/);document.title=t;$('#brand').innerHTML=m?'<em>'+esc(m[1])+'</em> '+esc(m[2]):esc(t);$('#nav').innerHTML='';$('#tools').innerHTML='';$('#foot').innerHTML='Private family archive.';
+  var open=function(key){return crypto.subtle.decrypt({name:'AES-GCM',iv:b64d(L.iv)},key,b64d(L.ct)).then(function(pt){var d=JSON.parse(new TextDecoder().decode(pt));LOCKED=null;load(d)})};
+  var form=function(note){$('#main').innerHTML='<section class="dark home">'+rings()+'<div class="wrap" style="padding-top:90px;padding-bottom:120px;max-width:620px;margin-left:max(22px,calc(50% - 590px))"><div class="eyebrow">Private family archive</div><h1 style="font-size:clamp(2.2rem,6vw,4rem)">'+(m?'<em class="b">'+esc(m[1])+'</em> '+esc(m[2]):esc(t))+'</h1><p class="lead">Enter the family password to come in.</p><form id="uf"><label class="sr" for="upw">Family password</label><input id="upw" type="password" autocomplete="current-password" placeholder="Family password" style="max-width:340px"><p style="margin:14px 0"><label style="display:inline;font-weight:400;color:#cfd3cb"><input type="checkbox" id="ukeep" checked> Keep me signed in on this device</label></p><p class="row"><button class="pill gold big" id="ugo">Open the archive</button><span id="umsg" role="alert" class="small" style="color:#f0b3a8">'+esc(note||'')+'</span></p></form></div></section>';
+    $('#uf').onsubmit=function(e){e.preventDefault();var pw=$('#upw').value,keep=$('#ukeep').checked,g=$('#ugo'),um=$('#umsg');if(!pw)return;g.disabled=true;um.textContent='Opening…';kdf(pw,b64d(L.salt),L.iter).then(function(key){return open(key).then(function(){if(keep)return crypto.subtle.exportKey('raw',key).then(function(r){try{localStorage.setItem(kk,b64(r))}catch(x){}})})}).catch(function(){g.disabled=false;um.textContent='That password did not open the archive. Please try again.'})};$('#upw').focus()};
+  if(!(window.crypto&&crypto.subtle)){$('#main').innerHTML='<section class="dark"><div class="wrap"><h1>This archive is locked</h1><p class="lead">This browser cannot open it from here. Please use the https:// link to the archive in Chrome, Safari, Edge or Firefox.</p></div></section>';return}
+  var st=null;try{st=localStorage.getItem(kk)}catch(x){}
+  if(st&&!msg)crypto.subtle.importKey('raw',b64d(st),{name:'AES-GCM'},true,['decrypt']).then(open).catch(function(){try{localStorage.removeItem(kk)}catch(x){}form()});else form(msg);
+}
+function exportHtml(lockedJson,fname){
+  var json=JSON.stringify(lockedJson||clean()).replace(/</g,'\\u003c').replace(/\u2028|\u2029/g,'');
+  var out=PRISTINE.replace(/(<script id="archive-data" type="application\/json">)[\s\S]*?(<\/script>)/,function(m,a,b){return a+json+b});
+  var name=fname||String(D.meta.title||'family-archive').replace(/[^\w\- ]+/g,'').trim().replace(/\s+/g,'-')||'family-archive';
+  save(new Blob([out],{type:'text/html'}),name+'.html');
+}
+
+/* ---------- Add to the archive ---------- */
+var PICKED=[];
+function b64(buf){var u=new Uint8Array(buf),s='',i;for(i=0;i<u.length;i+=0x8000)s+=String.fromCharCode.apply(null,u.subarray(i,i+0x8000));return btoa(s)}
+function prep(file){return new Promise(function(done){
+  var raw=function(){if(file.size>8e6)return done({error:file.name+' is larger than 8 MB.'});done({name:file.name,type:file.type||'application/octet-stream',blob:file})};
+  if(!/^image\/(jpeg|png|webp|gif|bmp)$/.test(file.type))return raw();
+  var img=new Image(),url=URL.createObjectURL(file);img.onload=function(){var m=2200,w=img.naturalWidth,h=img.naturalHeight,k=Math.min(1,m/Math.max(w,h)),c=document.createElement('canvas');c.width=Math.round(w*k);c.height=Math.round(h*k);c.getContext('2d').drawImage(img,0,0,c.width,c.height);URL.revokeObjectURL(url);c.toBlob(function(bl){if(!bl)return raw();done({name:file.name.replace(/\.[^.]+$/,'')+'.jpg',type:'image/jpeg',blob:bl,thumb:URL.createObjectURL(bl)})},'image/jpeg',.88)};img.onerror=function(){URL.revokeObjectURL(url);raw()};img.src=url})}
+function blob64(bl){return new Promise(function(ok,no){var r=new FileReader();r.onload=function(){ok(b64(r.result))};r.onerror=no;r.readAsArrayBuffer(bl)})}
+function checkHost(cb){if(HOSTED!==null)return cb(HOSTED);if(location.protocol==='file:'){HOSTED=false;return cb(false)}fetch('/__inbox/ping',{credentials:'same-origin'}).then(function(r){return r.ok?r.json():{}}).then(function(j){HOSTED=!!(j&&j.kit==='family-archive');cb(HOSTED)}).catch(function(){HOSTED=false;cb(false)})}
+function add(pid){
+  var about=P[pid]&&!P[pid].living?pid:'';PICKED=[];
+  after=function(){
+    var dr=$('#adrop'),fi=$('#afile'),msg=$('#amsg'),go=$('#ago'),draw=function(){$('#athumbs').innerHTML=PICKED.map(function(f,i){return(f.thumb?'<img src="'+f.thumb+'" alt="">':'<span>'+esc(f.name)+'</span>')}).join('');};
+    var take=function(list){var fs=[].slice.call(list,0,12-PICKED.length);msg.textContent='Preparing…';Promise.all(fs.map(prep)).then(function(rs){var errs=[];rs.forEach(function(r){if(r.error)errs.push(r.error);else PICKED.push(r)});msg.textContent=errs.join(' ');draw()})};
+    fi.onchange=function(e){take(e.target.files);fi.value=''};
+    dr.ondragover=function(e){e.preventDefault();dr.classList.add('on')};dr.ondragleave=function(){dr.classList.remove('on')};dr.ondrop=function(e){e.preventDefault();dr.classList.remove('on');take(e.dataTransfer.files)};
+    try{$('#afrom').value=localStorage.getItem('fa-name')||''}catch(e){}
+    $('#cfile').onchange=function(e){if(e.target.files[0])showContribution(e.target.files[0])};
+    checkHost(function(h){
+      go.textContent=h?'Send to the family archive':'Save my contribution';$('#ahow').innerHTML=h?'It goes straight to the family’s private inbox and appears in the archive after the next update.':'This saves one small file to your device. <strong>Send that file to the person who keeps this archive.</strong> Their AI assistant will read it and sort it into the right place.';
+      if(h)inbox();
+      go.onclick=function(){
+        var from=$('#afrom').value.trim(),note=$('#anote').value.trim();
+        if(!from){msg.textContent='Please add your name, so the family knows who shared this.';$('#afrom').focus();return}
+        if(!note&&!PICKED.length){msg.textContent='Add a photograph or document, or write what you remember.';return}
+        try{localStorage.setItem('fa-name',from)}catch(e){}
+        var ok=function(){$('#aform').innerHTML='<div class="note"><strong>Thank you, '+esc(from)+'.</strong> '+(h?'It is in the family inbox and will be sorted into the archive at the next update.':'Your contribution file has been saved to your device. Now send it to the person who keeps this archive.')+'</div><p><a class="btn alt" href="#/add" onclick="setTimeout(function(){location.reload()},50)">Add something else</a></p>';if(h)inbox()};
+        var fail=function(e){go.disabled=false;msg.textContent=((e&&e.message)||'It could not be sent.')+' Please try again.'};
+        var about=$('#aabout').value;go.disabled=true;msg.textContent=h?'Sending…':'Saving…';
+        if(!h){Promise.all(PICKED.map(function(f){return blob64(f.blob).then(function(d){return{name:f.name,type:f.type,data:d}})})).then(function(files){var id=new Date().toISOString().replace(/\D/g,'').slice(0,14)+Math.random().toString(36).slice(2,6);save(new Blob([JSON.stringify({kit:'family-archive-contribution',v:1,archive:D.meta.title||'',items:[{id:id,received:new Date().toISOString(),from:from,about:about,note:note,files:files}]})],{type:'application/json'}),'contribution-'+id+'.json');ok()}).catch(fail);return}
+        var jr=function(r){return r.json().then(function(j){if(!r.ok||j.ok===false)throw new Error(j.error||'It could not be sent.');return j})};
+        fetch('/__inbox',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({from:from,about:about,note:note})}).then(jr).then(function(j){var i=0,next=function(){if(i>=PICKED.length)return ok();var f=PICKED[i++];msg.textContent='Sending '+i+' of '+PICKED.length+'…';return fetch('/__inbox/file/'+j.id+'?name='+encodeURIComponent(f.name),{method:'PUT',credentials:'same-origin',headers:{'Content-Type':f.type},body:f.blob}).then(jr).then(next)};return next()}).catch(fail);
+      };
+    });
+  };
+  var opts='<option value="">The whole family, or I am not sure</option>'+D.people.filter(function(p){return!p.living}).sort(function(a,b){return String(a.name).localeCompare(String(b.name))}).map(function(p){return'<option value="'+esc(p.id)+'"'+(p.id===about?' selected':'')+'>'+esc(p.name)+(span(p)?' ('+esc(span(p))+')':'')+'</option>'}).join('');
+  return hero('Archive','Add to the <em class="b">Archive</em>','A photograph, a certificate, a letter, or simply something you remember. Share it here and it will be read, sorted and connected to the right people.')+light('<div class="card" style="max-width:760px" id="aform"><div class="drop" id="adrop"><p style="margin:0 0 10px"><strong>Drag photographs or documents here</strong>, or</p><label class="btn" for="afile" style="display:inline-block;margin:0">Choose files</label><input id="afile" type="file" multiple accept="image/*,.pdf,.txt,.doc,.docx,.rtf,.ged,.csv,.heic" class="sr"><p class="small mut" style="margin:10px 0 0">Up to 12 files. Photographs are resized before sending.</p><div class="thumbs" id="athumbs"></div></div><label for="anote">Tell us about it</label><textarea id="anote" rows="5" placeholder="Who is in it? Roughly when and where? What do you remember, or what does the family say? Anything written on the back?"></textarea><label for="aabout">Who is it mostly about?</label><select id="aabout">'+opts+'</select><label for="afrom">Your name</label><input id="afrom" type="text" maxlength="80" autocomplete="name"><p class="small mut" id="ahow" style="margin:16px 0 0"></p><p class="small mut">Please share only things you are happy for the family to see. Photographs of living people are kept out of the album.</p><p class="row" style="margin-bottom:0"><button class="btn" id="ago">Save my contribution</button><span id="amsg" role="status" class="small" style="color:#a5483d"></span></p></div><div id="ainbox"></div><h2>Did someone send you a contribution file?</h2><div class="card" style="max-width:760px"><p style="margin-top:0">If you keep this archive and a relative sent you a file named <strong>contribution-….json</strong>, open it here to see what they shared. To have it sorted in, give the photographs and their note to your AI assistant and type <strong>Continue</strong>.</p><label class="btn alt" for="cfile" style="display:inline-block;margin:0">Open a contribution file</label><input id="cfile" type="file" accept=".json,application/json" class="sr"><div id="cview"></div></div>');
+}
+function showContribution(f){var r=new FileReader();r.onload=function(){var el=$('#cview');try{var j=JSON.parse(String(r.result));if(j.kit!=='family-archive-contribution')throw 0;el.innerHTML=arr(j.items).map(function(x){return'<div class="note" style="margin-top:16px"><strong>From '+esc(x.from)+'</strong> <span class="mut small">'+esc(fmt(String(x.received).slice(0,10)))+'</span>'+(P[x.about]?'<div class="small">About '+plink(x.about)+'</div>':'')+(x.note?'<p style="white-space:pre-wrap">'+esc(x.note)+'</p>':'')+'<div class="ph">'+arr(x.files).map(function(q){var ok=/^image\/(png|jpe?g|webp|gif)$/.test(q.type)&&/^[A-Za-z0-9+\/=]+$/.test(q.data),u='data:'+(ok?q.type:'application/octet-stream')+';base64,'+String(q.data).replace(/[^A-Za-z0-9+\/=]/g,'');return'<figure>'+(ok?'<img src="'+u+'" alt="">':'')+'<figcaption><a class="btn alt" download="'+esc(q.name)+'" href="'+u+'">Save '+esc(q.name)+'</a></figcaption></figure>'}).join('')+'</div></div>'}).join('')}catch(e){el.innerHTML='<p class="note" role="alert">That is not a contribution file from this kit.</p>'}};r.readAsText(f)}
+function inbox(){fetch('/__inbox',{credentials:'same-origin'}).then(function(r){return r.json()}).then(function(j){var el=$('#ainbox'),it=arr(j.items).filter(function(x){return x.status!=='done'});if(!el)return;
+  el.innerHTML='<h2>Waiting to be sorted</h2>'+(it.length?'<ul class="plain">'+it.map(function(x){return'<li><strong>'+esc(x.from)+'</strong> <span class="mut small">'+esc(fmt(String(x.received).slice(0,10)))+'</span>'+(x.note?'<div>'+esc(x.note.length>220?x.note.slice(0,220)+'…':x.note)+'</div>':'')+(arr(x.files).length?'<div class="thumbs">'+x.files.map(function(f,n){return/^image\//.test(f.type)?'<img loading="lazy" src="/__inbox/file/'+encodeURIComponent(x.id)+'/'+n+'" alt="">':'<span>'+esc(f.name)+'</span>'}).join('')+'</div>':'')+'</li>'}).join('')+'</ul><div class="card" style="margin-top:16px"><h3>For the person who keeps this archive</h3><p style="margin:0">Open your AI assistant and type <strong>Continue</strong>. It will collect everything waiting here, read each item, and sort it into the archive.</p></div>':'<p class="mut">Nothing is waiting. Everything shared so far is already in the archive.</p>')}).catch(function(){})}
+
+function welcome(msg){
+  document.title='Family Archive viewer';$('#nav').innerHTML='';$('#tools').innerHTML='';$('#foot').innerHTML='Family Archive Kit viewer. Your file is opened on this device only and is never uploaded.';
+  $('#main').innerHTML='<section class="dark home">'+rings()+'<div class="wrap" style="padding-top:70px;padding-bottom:90px"><div class="eyebrow">Family Archive Kit</div><h1 style="font-size:clamp(2.4rem,6.5vw,4.6rem);max-width:14ch">Open your family <em class="b">archive</em></h1><p class="lead">Your AI assistant gave you a file called <strong>archive.json</strong>. Open it here to see your family archive, then download it as a single file you can keep and share.</p>'+(msg?'<p class="note" role="alert">'+esc(msg)+'</p>':'')+'<div class="drop" id="drop" style="max-width:620px;margin-top:22px"><p style="margin-top:0"><strong>Drag archive.json here</strong>, or</p><p><label class="pill gold big" for="file" style="display:inline-block">Choose the file</label><input id="file" type="file" accept=".json,application/json" class="sr"></p><p class="small mut" style="margin-bottom:0">Nothing is uploaded. The file stays on your device.</p></div><p style="margin-top:20px"><button class="pill big" id="ex">See an example family first</button></p></div></section>';
+  var dr=$('#drop'),read=function(f){if(!f)return;var r=new FileReader();r.onload=function(){try{load(JSON.parse(String(r.result)));location.hash='#/'}catch(e){welcome('That file could not be opened. '+e.message+' Ask your AI assistant to check that archive.json is valid.')}};r.readAsText(f)};
+  $('#file').onchange=function(e){read(e.target.files[0])};
+  dr.ondragover=function(e){e.preventDefault();dr.classList.add('on')};dr.ondragleave=function(){dr.classList.remove('on')};dr.ondrop=function(e){e.preventDefault();dr.classList.remove('on');read(e.dataTransfer.files[0])};
+  $('#ex').onclick=function(){fetch('example.json').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){load(d);location.hash='#/'}).catch(function(){welcome('The example could not be loaded here. It is the file docs/example.json in the kit.')})};
+}
+window.addEventListener('hashchange',route);
+try{var raw=document.getElementById('archive-data').textContent.trim(),j0=raw?JSON.parse(raw):null;if(j0&&j0.locked){LOCKED=j0;unlock()}else if(j0)load(j0);else welcome()}catch(e){welcome('The archive inside this file is damaged. '+e.message)}
+})();
+</script>
+</body>
+</html>
