@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "schema": 1,
+    "title": "The Family Archive",
+    "headline": "They came before us. *We remember.*",
+    "subtitle": "A family archive",
+    "intro": "",
+    "root": "home_person",
+    "updated": "2000-01-01"
+  },
+  "people": [
+    {"id": "home_person", "name": "Replace with the home person's full name", "sex": "U", "living": true}
+  ],
+  "parents": [],
+  "unions": [],
+  "sources": [
+    {"id": "family-knowledge", "title": "What the family told us", "kind": "Family knowledge", "seen": "family", "repository": "The family", "date": "2000-01-01", "notes": "Names, dates and places given by the family at the start. Each stays at grade D until a record confirms it."}
+  ],
+  "places": [],
+  "media": [],
+  "stories": [],
+  "questions": [],
+  "changelog": []
+}
