@@ -1,0 +1,4 @@
+# Same bytes on every computer, so the generated-file checks agree on Windows too.
+* text=auto eol=lf
+*.jpg binary
+*.woff2 binary

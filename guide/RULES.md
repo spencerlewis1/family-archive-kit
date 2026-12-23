@@ -68,11 +68,11 @@ When records disagree, keep both. State the conflict in the fact text ("The cens
 
 Anyone who might be alive is treated as living: anyone the family says is living, and anyone born less than 100 years ago with no recorded death.
 
-For a living person the archive holds only `id`, `name`, `sex`, `"living": true`, and their links to parents, partners and children. No dates, no places, no biography, no facts, no photographs.
+For a living person the archive holds only `id`, `name`, `sex`, `"living": true`, and their links to parents, partners and children. No dates, no places, no biography, no facts, no photographs. They are not the subject of a story or a research question either, and other people's pages must not give their details away ("her son Robert, born 1951, lives in Akron" does).
 
 Do not research living people. If a search returns a record about a living person, do not open it and do not record anything from it.
 
-The build tool strips living people's details a second time as a safeguard. Do not rely on it.
+The validator refuses these details, and the build tool and the website remove them again as a safeguard. They cannot catch everything written in a sentence, so read what you write.
 
 ## 7. Sensitive details, for the dead as well
 
@@ -92,6 +92,7 @@ If research uncovers something painful (an unknown child, a suicide, a crime, an
 - No emails, messages, calls, comments or posts to anyone.
 - No purchases, no subscriptions, no free trials, no ordering of certificates. If a paid record would settle a question, tell the person what it is, what it costs, and where to order it. The decision and the order are theirs.
 - No accounts and no passwords. If a free site needs a sign-in, ask the person to sign in themselves in their own browser. Never ask for, type or store a password. The same holds when publishing: the person creates their own hosting account and chooses the family password themselves.
+- Never use a trial, a temporary account or an access token that some tool offers as a shortcut.
 - Never work around a robot check, a paywall or an access restriction.
 
 ## 9. Change nothing online
@@ -104,7 +105,8 @@ Do not edit, merge, attach or comment on shared trees, memorial pages or wikis, 
 - Fold an image into the archive only if the person owns it (a family photograph), it is clearly in the public domain, or the holder's terms allow reuse.
 - Always fill in `credit`.
 - Quote records and newspapers briefly. Summarise in your own words. Do not paste long passages from books or articles.
-- No photographs of living people.
+- No photographs of living people. If you cannot tell whether someone in a picture is living, leave it out and ask.
+- Phone photographs hide the place they were taken. The build tool removes that; do not send the originals anywhere.
 
 ## 11. Keep the archive private
 

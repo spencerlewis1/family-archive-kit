@@ -8,3 +8,8 @@ archive.html
 node_modules/
 __pycache__/
 .DS_Store
+# The same files, in case an assistant or a browser saves them beside the kit instead of inside my-family/.
+/archive.json
+/PROGRESS.md
+contribution-*.json
+tests/package-lock.json

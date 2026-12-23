@@ -34,7 +34,7 @@ Run `python3 tools/validate.py my-family/archive.json` after every change. It ch
 | Field | Required | Meaning |
 |---|---|---|
 | `schema` | yes | Always `1`. |
-| `title` | yes | Shown at the top of the site. Use the form "The Surname Family Archive": the word after "The" is shown in gold. |
+| `title` | yes | Shown at the top of the site. Use the form "The Surname Family Archive": the surname (one word or several) is shown in gold. |
 | `root` | yes | The id of the home person. Every relationship is described from their point of view. |
 | `headline` | no, but do set it | The large line on the front page. Six words or fewer. Put one word or phrase between asterisks to set it in gold italics: `"Before us, there were *them*."` If absent, a default line is used. |
 | `subtitle` | no | A short line above the headline. |
@@ -65,7 +65,7 @@ Run `python3 tools/validate.py my-family/archive.json` after every change. It ch
 |---|---|---|
 | `id`, `name` | yes | For a married woman, give the name she is best known by and put other forms in `alt`. |
 | `sex` | yes | `M`, `F` or `U`. Used only to choose words such as "grandmother". |
-| `living` | yes | `true` or `false`. A living person has **no other fields**. |
+| `living` | yes | `true` or `false`. A living person has **no other fields**: the validator refuses them. Living people may not appear in `media`, `stories` or `questions` either. |
 | `alt` | no | Other spellings and names found in records. |
 | `born`, `died` | no | The best-supported date and place. The evidence goes in `facts`. |
 | `bio` | no | A short life summary in plain words. State only what the facts support. |
@@ -83,7 +83,7 @@ One entry per child-parent link.
 {"child": "harold_marlowe", "parent": "thomas_marlowe", "grade": "A", "sources": ["harold-birth-1921"], "note": "The birth register names both parents."}
 ```
 
-The `note` says in one sentence why you believe the link. Normally a person has at most two parents. For adoption or step-parents, say so in the `note`.
+The `note` says in one sentence why you believe the link. Normally a person has at most two parents. For adoption, foster or step-parents, say so in the `note` ("Adoptive father"). The chart draws two parents; the person's page lists them all.
 
 ## `unions`
 
@@ -135,20 +135,31 @@ One entry for each place named in a birth, death or marriage, so it appears on t
 ## `media`
 
 ```json
-{"id": "wedding-1946", "title": "Harold and Ruth on their wedding day", "date": "1946-05-18", "people": ["harold_marlowe", "ruth_ellison"], "caption": "Outside the church.", "credit": "Marlowe family album", "file": "media/wedding-1946.jpg"}
+{"id": "wedding-1946", "title": "Harold and Ruth on their wedding day", "date": "1946-05-18", "people": ["harold_marlowe", "ruth_ellison"], "caption": "Outside the church.", "credit": "Marlowe family album", "file": "media/wedding-1946.jpg", "kind": "photo", "describe": "A couple outside a church door; the bride holds white flowers"}
 ```
 
-Give either `url` (a link to the image at its source) or `file` (a photograph in `my-family/media/`, which the build tool folds into the archive if it is under 1.5 MB). `credit` is required for files. No living people.
+| Field | Required | Meaning |
+|---|---|---|
+| `id`, `title` | yes | The title is a fact, not a guess: "Harold at the tool works", or "Two people on a porch" if nobody knows who they are. |
+| `file` or `url` | one of them | `file` is a photograph in `my-family/media/`. `url` links to the image at its source. |
+| `kind` | recommended | `portrait` (one person's likeness; used on their page and in the tree), `photo`, `document`, or `place` (a street, a house, a ship). |
+| `people` | no | Ids of the people shown. **Never anyone living.** |
+| `describe` | recommended | What the picture shows, read aloud to people who cannot see it. |
+| `date`, `caption` | no | |
+| `credit` | with `file` | Whose photograph it is. |
+| `source` | no | For a document: the id of its entry in `sources`. The picture then appears on that record's page. |
 
-The first image in the list that names a person is used as the portrait on that person's page, so put the best likeness first.
+Copy photographs in at full size. The build makes large ones smaller, turns them the right way up, removes hidden details such as the GPS position a phone records, and leaves your originals alone. JPG, PNG, WebP and GIF always work; HEIC (iPhone) usually works on a Mac and otherwise needs saving as JPG first. Any picture it cannot use is named on a line starting `PHOTO LEFT OUT`.
+
+If no picture is marked `portrait`, the first `photo` in the list that names the person is used.
 
 ## `stories`
 
 ```json
-{"id": "nora-crossing", "title": "Nora's crossing", "text": "Paragraphs separated by a blank line.", "people": ["nora_byrne"], "sources": ["nora-passenger-1914"]}
+{"id": "nora-crossing", "title": "Nora's crossing", "text": "Paragraphs separated by a blank line.", "people": ["nora_byrne"], "sources": ["nora-passenger-1914"], "image": "nora-ship"}
 ```
 
-Stories are short narratives built from the facts. Say which parts are record and which are family memory.
+Stories are short narratives built from the facts. Say which parts are record and which are family memory. `image` (optional) is the id of a `media` entry to show at the top.
 
 ## `questions`
 
