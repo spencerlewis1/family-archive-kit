@@ -65,6 +65,9 @@ def check_shape(d):
         return ['The file must be an object with a "people" list.']
     if d.get("meta") is not None and not isinstance(d["meta"], dict):
         bad.append('"meta" must be an object')
+    for key in ("title", "headline", "subtitle", "intro", "root", "updated"):
+        if isinstance(d.get("meta"), dict) and d["meta"].get(key) is not None and not isinstance(d["meta"][key], str):
+            bad.append('meta.%s must be text in quotation marks' % key)
     ev = (d.get("meta") or {}).get("events") if isinstance(d.get("meta"), dict) else None
     if ev is not None and not (isinstance(ev, list) and all(isinstance(x, dict) for x in ev)):
         bad.append('meta.events must be a list like [{"date": "1918-11-11", "text": "..."}]')
@@ -83,7 +86,8 @@ def check_shape(d):
                 if x.get(key) is not None and not (isinstance(x[key], list) and all(isinstance(s, str) for s in x[key])):
                     bad.append('%s[%d]: "%s" must be a list of text values in square brackets' % (k, i, key))
             for key in ("id", "name", "title", "text", "note", "notes", "bio", "caption", "credit", "file", "url", "date", "place",
-                        "child", "parent", "a", "b", "citation", "repository", "kind", "next", "describe", "image", "source"):
+                        "child", "parent", "a", "b", "citation", "repository", "kind", "next", "describe", "image", "source",
+                        "sex", "grade", "seen", "status", "data"):
                 if x.get(key) is not None and not isinstance(x[key], str):
                     bad.append('%s[%d]: "%s" must be text in quotation marks' % (k, i, key))
             if k == "people":
@@ -91,11 +95,16 @@ def check_shape(d):
                     e = x.get(key)
                     if e is not None and not isinstance(e, (dict, str)):
                         bad.append('people[%d]: "%s" must look like {"date": "1921", "place": "..."}' % (i, key))
+                    elif isinstance(e, dict) and any(isinstance(e.get(q), (list, dict)) for q in ("date", "place")):
+                        bad.append('people[%d]: the date and place in "%s" must be text' % (i, key))
                 fs = x.get("facts")
                 if fs is not None and not (isinstance(fs, list) and all(isinstance(f, dict) for f in fs)):
                     bad.append('people[%d]: "facts" must be a list of objects' % i)
                 else:
                     for j, f in enumerate(fs or []):
+                        for key in ("label", "text", "grade"):
+                            if f.get(key) is not None and not isinstance(f[key], str):
+                                bad.append('people[%d] fact %d: "%s" must be text in quotation marks' % (i, j, key))
                         s = f.get("sources")
                         if s is not None and not (isinstance(s, list) and all(isinstance(r, str) for r in s)):
                             bad.append('people[%d] fact %d: "sources" must be a list of source ids in square brackets' % (i, j))
@@ -272,11 +281,12 @@ def validate(d, folder=None):
         if cb and pd and cb > pd + (0 if ids[par].get("sex") == "F" else 1) and not noted:
             E(f"parent link {c} -> {par}: parent died {pd}, before the child was born in {cb}")
     counts = {}
-    for c, _ in seen_pairs:
-        counts[c] = counts.get(c, 0) + 1
+    for x in d.get("parents") or []:
+        if not re.search(r"adopt|step|foster|guardian", x.get("note") or "", re.I):
+            counts[x.get("child")] = counts.get(x.get("child"), 0) + 1
     for c, n in counts.items():
         if n > 2:
-            W(f"{c}: has {n} parents listed; keep only two unless adoption or step-parents are noted")
+            W(f"{c}: has {n} parents listed; keep two, and give the others a note such as \"Adoptive father\" or \"Stepmother\"")
 
     # loops: walk up once, marking people as "in progress" and "finished"
     par_of, state = {}, {}
@@ -443,9 +453,10 @@ def validate(d, folder=None):
     for k in ("parents", "unions", "stories", "media", "questions"):
         for x in d.get(k) or []:
             used.update(x.get("sources") or [])
-    for sid in sids:
-        if sid not in used:
-            W(f"source {sid}: is not cited by anything")
+    used.update(m["source"] for m in d.get("media") or [] if m.get("source"))
+    idle = [sid for sid in sids if sid not in used]
+    if idle and len(people) > 1:
+        W("sources not cited by anything: " + short(idle))
     return errors, warnings
 
 

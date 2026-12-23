@@ -26,8 +26,10 @@ In a new chat, attach your saved `archive.json` and `PROGRESS.md`, paste the kit
 
 ## I can't see my archive
 
-- If your assistant made a file called `archive.html`, double-click it.
-- If you only have `archive.json`, open the [Viewer](https://spencerlewis1.github.io/family-archive-kit/) and drop the file onto the page. Nothing is uploaded: it opens on your own device. Then use About → "Download as one file".
+- Open your **Family Archive** folder and double-click **Family Archive.html**. If it is not there, tell your assistant: "Please put my archive at the top of my folder." (The original is `archive.html`, inside the kit folder, in **my-family**.)
+- If you only have `archive.json`, open the [Viewer](https://spencerlewis1.github.io/family-archive-kit/) and drop the file onto the page. Nothing is uploaded: it opens on your own device. Then use About → "Download as one file". If the archive has photographs, choose them at the same time as `archive.json`.
+- If the Viewer says part of the file is missing, the copy was cut short. Tell your assistant: "The Viewer could not open archive.json. Please check it and give it to me again."
+- If your phone shows a blank page or only text, save the file first and open it in Safari or Chrome, or use a computer.
 
 ## The assistant found something that is wrong
 
@@ -57,6 +59,9 @@ It needs permission to use a folder on your computer. See "Step 1" in the [READM
 
 - **"Needs Node.js"**: install the LTS version from [nodejs.org](https://nodejs.org) (a normal installer), then type **Publish** again.
 - **"Needs sign-in"**: create your free Cloudflare account at [dash.cloudflare.com/sign-up](https://dash.cloudflare.com/sign-up), confirm the email they send, then type **Publish** again and click **Allow** when a browser window asks.
+- **You clicked Allow but the window says the page cannot be reached**: tell your assistant "use the sign-in code instead".
+- **"Needs email confirmed"**: click the link in the email from Cloudflare (look in spam), then type **Publish** again.
+- **"Stop, not locked"**: do not share the address. Let your assistant follow the message.
 - **It asks for a payment card**: you are on the wrong page. The free plan needs no card. Go back to the dashboard home.
 - **The address shows an error for the first minute**: a brand-new address can take a minute or two to start working. Wait and reload.
 
@@ -66,7 +71,19 @@ Tell your assistant: "I forgot the family password." It will give you a new setu
 
 ## A relative cannot open the archive
 
-Check they have the exact address and the exact password (capital letters matter). The site keeps them signed in for 30 days on each device.
+Check they have the exact address and the exact password (capital letters matter). They can tick **Show what I type** to see it. After five wrong tries they must wait half a minute, a little longer each time; other people are not affected. The site keeps them signed in for 30 days on each device.
+
+## A photograph is missing from the archive
+
+Ask your assistant: "Were any photos left out when you built the archive?" The usual reasons are an iPhone HEIC picture (open it on the computer and save it as JPG), a very large file, or someone living in the picture: those are kept out on purpose.
+
+## My assistant says the archive has errors
+
+That is the kit checking its work, for example a child born before their parent. Type: `Fix every error the validator lists, then build again.` Your last good archive stays as it was until then.
+
+## I want the newest version of the kit
+
+Type: `Update the kit to the newest version and keep my-family exactly as it is.` Copy your **Family Archive** folder somewhere safe first.
 
 ## A relative added a photo but it is not in the archive
 
@@ -77,4 +94,5 @@ Things added through **Add to the archive** wait in an inbox until your assistan
 - `python3 tools/validate.py my-family/archive.json` lists every problem in the archive.
 - `python3 tools/build.py my-family` rebuilds `my-family/archive.html`.
 - `python3 tools/inbox.py my-family` collects what relatives have added; `python3 tools/publish.py my-family` publishes.
+- On Windows, write `py -3` instead of `python3`.
 - The Python tools need only Python 3.8 or later. Publishing also needs Node.js, which runs Cloudflare's `wrangler` tool through `npx` without installing it permanently.

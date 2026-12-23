@@ -2,7 +2,7 @@
 
 ## After editing the README or any guide
 
-Run `python3 tools/make_prompt.py`. It rebuilds `START-PROMPT.txt`, the paste-in copy for assistants that cannot open links.
+Run `python3 tools/make_prompt.py`. It rebuilds `START-PROMPT.txt`, the paste-in copy for assistants that cannot open links, and its copy `docs/start.txt`. A test fails if you forget.
 
 ## If you copy or rename the repository
 
@@ -31,14 +31,11 @@ The Viewer is `docs/index.html`, served by GitHub Pages from the `docs` folder o
 
 The site template is assembled from `site-src/`: `viewer.html` (all markup, styles and script), the two Fraunces font files, and `basemap.json` (map outlines). Edit `site-src/viewer.html`, then run `python3 tools/assemble.py` to rebuild `docs/index.html`. People using the kit never run this.
 
+The pictures in the example (`docs/media/`) are drawn by `site-src/example-art/draw.js`. They show nobody: the family is invented.
+
 ## Testing a change
 
-```
-python3 tools/validate.py docs/example.json
-mkdir -p /tmp/fa && cp docs/example.json /tmp/fa/archive.json && python3 tools/build.py /tmp/fa
-```
-
-Then open `/tmp/fa/archive.html` and click through every page.
+See [tests/README.md](../tests/README.md). GitHub runs the same tests on every pull request.
 
 ## What must never be in this repository
 

@@ -27,7 +27,7 @@ def read_json(path):
 def write_text(path, text):
     """Write a whole file or nothing, so an interrupted run never leaves half an archive behind."""
     tmp = path + ".part"
-    with open(tmp, "w", encoding="utf-8") as f:
+    with open(tmp, "w", encoding="utf-8", newline="\n") as f:
         f.write(text)
     os.replace(tmp, path)
 

@@ -33,7 +33,7 @@ def slug(title):
 
 
 def tool_env():
-    return dict(os.environ, WRANGLER_SEND_METRICS="false", NO_COLOR="1", FORCE_COLOR="0")
+    return dict(os.environ, WRANGLER_SEND_METRICS="false", WRANGLER_HIDE_BANNER="true", NO_COLOR="1", FORCE_COLOR="0")
 
 
 def prepare_site(folder, new_password=False, account=None):
@@ -69,10 +69,6 @@ def prepare_site(folder, new_password=False, account=None):
     if account:
         cfg["account"] = account
     write_json(cfg_path, cfg)
-    try:
-        os.chmod(cfg_path, 0o600)
-    except OSError:
-        pass
 
     wr = {
         "name": cfg["name"],
@@ -89,6 +85,11 @@ def prepare_site(folder, new_password=False, account=None):
         wr["account_id"] = cfg["account"]
     write_text(os.path.join(site, "wrangler.jsonc"),
                "// Written by tools/publish.py. Keep this folder private: it holds the keys to your family's inbox.\n" + json.dumps(wr, indent=2) + "\n")
+    for name in ("site.json", "wrangler.jsonc"):        # both hold the inbox key
+        try:
+            os.chmod(os.path.join(site, name), 0o600)
+        except OSError:
+            pass
     print("Prepared %s" % site)
     return cfg
 
@@ -182,9 +183,13 @@ def main(argv=None):
     out = ANSI.sub("", (run.stdout or b"").decode("utf-8", "replace"))
     for k in ("setup_code", "inbox_key"):
         out = out.replace(cfg[k], "(hidden)")
-    print(out)
     if run.returncode != 0:
-        print(explain(out, folder))
+        # Cloudflare's own text also suggests temporary accounts and API tokens, which are wrong here,
+        # so it is shown only when it holds something needed.
+        step = explain(out, folder)
+        if step.startswith(("NEEDS AN ACCOUNT", "Publishing did not")):
+            print(out)
+        print(step)
         return 1
     m = re.search(r"https://[\w.-]+\.workers\.dev", out)
     if m:
@@ -192,6 +197,7 @@ def main(argv=None):
         write_json(os.path.join(site, "site.json"), cfg)
     url = cfg.get("url")
     if not url:
+        print(out)
         print("Published, but the address was not shown. Find it in the Cloudflare dashboard under Workers & Pages.")
         return 0
 
