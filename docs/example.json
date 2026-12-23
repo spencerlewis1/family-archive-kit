@@ -3,18 +3,38 @@
     "schema": 1,
     "title": "The Marlowe Family Archive",
     "subtitle": "A fictional example family",
-    "intro": "Four generations of the Marlowe, Ellison, Vasquez and Bennett families, traced from family memory back to the original records.",
+    "intro": "Five generations of the Marlowe, Ellison, Vasquez and Bennett families, traced from family memory back to the original records.",
     "note": "This is an invented family used to demonstrate the Family Archive Kit. None of these people, places or records are real.",
     "root": "alex_marlowe",
-    "updated": "2026-01-15",
+    "updated": "2026-03-08",
     "events": [
+      {
+        "date": "1914-08",
+        "text": "The First World War begins in Europe."
+      },
       {
         "date": "1918-11-11",
         "text": "The First World War ends."
       },
       {
+        "date": "1920-08-18",
+        "text": "American women win the right to vote."
+      },
+      {
         "date": "1929-10",
         "text": "The stock market crashes and the Depression begins."
+      },
+      {
+        "date": "1941-12-07",
+        "text": "The attack on Pearl Harbor brings the United States into the Second World War."
+      },
+      {
+        "date": "1945-09-02",
+        "text": "The Second World War ends."
+      },
+      {
+        "date": "1969-07-20",
+        "text": "Two people walk on the Moon."
       }
     ],
     "headline": "Before us, there were *them*."
@@ -51,7 +71,7 @@
         "date": "1998-11-02",
         "place": "Fairhaven, Ohio"
       },
-      "bio": "A machinist who spent forty years at the Fairhaven tool works. He registered for the draft in 1942 and served in the Army until 1945.",
+      "bio": "A machinist who spent forty years at the Fairhaven tool works. He registered for the draft in 1942 and, by his obituary, served in the Army until 1945. He married Ruth Ellison the following spring.",
       "facts": [
         {
           "label": "Birth",
@@ -87,6 +107,14 @@
           ]
         },
         {
+          "label": "Marriage",
+          "text": "Married Ruth Ellison on 18 May 1946 in Fairhaven. The register names both sets of parents.",
+          "grade": "A",
+          "sources": [
+            "marlowe-ellison-marriage-1946"
+          ]
+        },
+        {
           "label": "Death",
           "text": "2 November 1998 in Fairhaven.",
           "grade": "B",
@@ -102,7 +130,8 @@
       "sex": "F",
       "living": false,
       "alt": [
-        "Ruth N. Ellison"
+        "Ruth N. Ellison",
+        "Ruth E. Marlowe"
       ],
       "born": {
         "date": "1924-08-30",
@@ -112,7 +141,7 @@
         "date": "2010-02-17",
         "place": "Fairhaven, Ohio"
       },
-      "bio": "A schoolteacher. The family remembers her as the keeper of the photograph albums.",
+      "bio": "A schoolteacher in Fairhaven, and the elder daughter of an Irish immigrant. The family remembers her as the keeper of the photograph albums, and the one who wrote names and dates on the backs.",
       "facts": [
         {
           "label": "Birth",
@@ -124,11 +153,36 @@
           ]
         },
         {
+          "label": "Household in 1940",
+          "text": "A daughter, aged 15, in the home of Walter and Nora Ellison.",
+          "grade": "A",
+          "sources": [
+            "ellison-1940-census"
+          ]
+        },
+        {
           "label": "Teacher",
           "text": "Taught at Fairhaven Elementary for many years, as the family remembers it.",
           "grade": "D",
           "sources": [
             "family-interview-2026"
+          ]
+        },
+        {
+          "label": "Marriage",
+          "text": "Married Harold Marlowe on 18 May 1946. The register calls her a teacher.",
+          "grade": "A",
+          "sources": [
+            "marlowe-ellison-marriage-1946"
+          ]
+        },
+        {
+          "label": "Death",
+          "text": "17 February 2010, by a volunteer memorial page. The burial register confirms the year.",
+          "grade": "B",
+          "sources": [
+            "ruth-grave",
+            "oak-hill-burials"
           ]
         }
       ]
@@ -146,14 +200,30 @@
         "date": "2001",
         "place": "Columbus, Ohio"
       },
-      "bio": "Harold's older sister.",
+      "bio": "Harold's older sister. She stood as a witness at his wedding in 1946 beside Joseph Dunn, whom she later married.",
       "facts": [
+        {
+          "label": "Birth",
+          "text": "About 1918, from her age in the 1940 census.",
+          "grade": "B",
+          "sources": [
+            "marlowe-1940-census"
+          ]
+        },
         {
           "label": "Household",
           "text": "Listed as a daughter, aged 21, in her parents' 1940 household.",
           "grade": "A",
           "sources": [
             "marlowe-1940-census"
+          ]
+        },
+        {
+          "label": "Death",
+          "text": "Died in 2001 in Columbus, by an obituary index.",
+          "grade": "B",
+          "sources": [
+            "pearl-obituary-2001"
           ]
         }
       ]
@@ -171,7 +241,7 @@
         "date": "1987-06-21",
         "place": "Fairhaven, Ohio"
       },
-      "bio": "Came to Ohio for factory work after the war. His parents have not yet been identified.",
+      "bio": "Came to Ohio from New Mexico for factory work after the war, and married Clara Bennett in Fairhaven in 1947. His parents have not yet been identified.",
       "facts": [
         {
           "label": "Birth",
@@ -183,6 +253,14 @@
           ]
         },
         {
+          "label": "Marriage",
+          "text": "Married Clara Bennett on 14 June 1947. The space for his parents was left blank.",
+          "grade": "A",
+          "sources": [
+            "vasquez-bennett-marriage-1947"
+          ]
+        },
+        {
           "label": "Death",
           "text": "21 June 1987 in Fairhaven, by the state death index. The certificate has not been read.",
           "grade": "B",
@@ -190,6 +268,9 @@
             "miguel-death-index-1987"
           ]
         }
+      ],
+      "alt": [
+        "Michael Vasquez"
       ]
     },
     {
@@ -207,14 +288,32 @@
       },
       "facts": [
         {
+          "label": "Birth",
+          "text": "1 December 1923, as she gave it at her marriage. The 1940 census agrees, listing her as 16.",
+          "grade": "B",
+          "sources": [
+            "vasquez-bennett-marriage-1947",
+            "bennett-1940-census"
+          ]
+        },
+        {
           "label": "Marriage",
           "text": "Married Miguel Vasquez on 14 June 1947 in Fairhaven.",
           "grade": "A",
           "sources": [
             "vasquez-bennett-marriage-1947"
           ]
+        },
+        {
+          "label": "Burial",
+          "text": "Buried in the Bennett lot in 2015.",
+          "grade": "A",
+          "sources": [
+            "oak-hill-burials"
+          ]
         }
-      ]
+      ],
+      "bio": "Born and raised in Fairhaven, the daughter of a baker. She married Miguel Vasquez at twenty-three and outlived him by almost thirty years."
     },
     {
       "id": "thomas_marlowe",
@@ -229,14 +328,31 @@
         "date": "1961",
         "place": "Fairhaven, Ohio"
       },
-      "bio": "A railway clerk, and head of the Marlowe household in 1940.",
+      "bio": "A railway clerk in Fairhaven, and head of the Marlowe household in 1940, when both his grown children were still at home.",
       "facts": [
+        {
+          "label": "Birth",
+          "text": "About March 1889. The year fits his age in 1940; the month is from the family.",
+          "grade": "B",
+          "sources": [
+            "marlowe-1940-census",
+            "family-interview-2026"
+          ]
+        },
         {
           "label": "Household in 1940",
           "text": "Head of household, aged 51, a railway clerk, with wife Ada and children Pearl and Harold.",
           "grade": "A",
           "sources": [
             "marlowe-1940-census"
+          ]
+        },
+        {
+          "label": "Burial",
+          "text": "Buried at Oak Hill in 1961.",
+          "grade": "A",
+          "sources": [
+            "oak-hill-burials"
           ]
         }
       ]
@@ -256,14 +372,31 @@
       },
       "facts": [
         {
+          "label": "Birth",
+          "text": "About 1893, from her age, 47, in the 1940 census.",
+          "grade": "B",
+          "sources": [
+            "marlowe-1940-census"
+          ]
+        },
+        {
           "label": "Maiden name",
           "text": "Finch, on her son Harold's birth entry.",
           "grade": "A",
           "sources": [
             "harold-birth-1921"
           ]
+        },
+        {
+          "label": "Burial",
+          "text": "Buried beside Thomas in 1970.",
+          "grade": "A",
+          "sources": [
+            "oak-hill-burials"
+          ]
         }
-      ]
+      ],
+      "bio": "Thomas's wife, and mother of Pearl and Harold. Her maiden name was lost to the family until Harold's birth entry was read."
     },
     {
       "id": "walter_ellison",
@@ -280,14 +413,39 @@
       },
       "facts": [
         {
+          "label": "Birth",
+          "text": "About 1890, from his age, 50, in the 1940 census.",
+          "grade": "B",
+          "sources": [
+            "ellison-1940-census"
+          ]
+        },
+        {
+          "label": "Occupation",
+          "text": "Carpenter in 1940.",
+          "grade": "A",
+          "sources": [
+            "ellison-1940-census"
+          ]
+        },
+        {
           "label": "Named as father",
           "text": "Named as the bride's father on Ruth's 1946 marriage record.",
           "grade": "A",
           "sources": [
             "marlowe-ellison-marriage-1946"
           ]
+        },
+        {
+          "label": "Burial",
+          "text": "Buried at Oak Hill in 1952.",
+          "grade": "A",
+          "sources": [
+            "oak-hill-burials"
+          ]
         }
-      ]
+      ],
+      "bio": "A carpenter in Fairhaven and the husband of Nora Byrne. He died six years after his daughter Ruth was married."
     },
     {
       "id": "nora_byrne",
@@ -295,15 +453,32 @@
       "sex": "F",
       "living": false,
       "born": {
-        "date": "1896",
+        "date": "1896-02-02",
         "place": "County Clare, Ireland"
       },
       "died": {
         "date": "1981",
         "place": "Fairhaven, Ohio"
       },
-      "bio": "Crossed the Atlantic alone at eighteen. The passenger list gives her destination as an aunt's house in Fairhaven.",
+      "bio": "Crossed the Atlantic alone at eighteen. The passenger list gives her destination as an aunt's house in Fairhaven, the town where she stayed for the rest of her life.",
       "facts": [
+        {
+          "label": "Birth",
+          "text": "Born 2 February and baptised 9 February 1896 in County Clare, by the parish register. The family says Ennis; the register does not name the town.",
+          "grade": "A",
+          "sources": [
+            "nora-baptism-1896",
+            "family-interview-2026"
+          ]
+        },
+        {
+          "label": "Household in 1940",
+          "text": "Wife of Walter Ellison, aged 44, born in Ireland, with daughters Margaret and Ruth.",
+          "grade": "A",
+          "sources": [
+            "ellison-1940-census"
+          ]
+        },
         {
           "label": "Arrival",
           "text": "Arrived in New York in May 1914, aged 18, a domestic servant from County Clare.",
@@ -313,13 +488,16 @@
           ]
         },
         {
-          "label": "Birthplace",
-          "text": "The family says Ennis. The passenger list says only County Clare.",
-          "grade": "D",
+          "label": "Burial",
+          "text": "Buried beside Walter in 1981.",
+          "grade": "A",
           "sources": [
-            "family-interview-2026"
+            "oak-hill-burials"
           ]
         }
+      ],
+      "alt": [
+        "Honora Byrne"
       ]
     },
     {
@@ -337,14 +515,39 @@
       },
       "facts": [
         {
+          "label": "Birth",
+          "text": "About 1895, from his age, 45, in the 1940 census.",
+          "grade": "B",
+          "sources": [
+            "bennett-1940-census"
+          ]
+        },
+        {
+          "label": "Occupation",
+          "text": "Baker, with his own shop, in 1940.",
+          "grade": "A",
+          "sources": [
+            "bennett-1940-census"
+          ]
+        },
+        {
           "label": "Named as father",
           "text": "Named on Clara's 1947 marriage record.",
           "grade": "A",
           "sources": [
             "vasquez-bennett-marriage-1947"
           ]
+        },
+        {
+          "label": "Burial",
+          "text": "Buried at Oak Hill in 1944.",
+          "grade": "A",
+          "sources": [
+            "oak-hill-burials"
+          ]
         }
-      ]
+      ],
+      "bio": "A baker on Main Street in Fairhaven. He died in 1944, before his daughter Clara was married."
     },
     {
       "id": "lillian_hart",
@@ -361,14 +564,39 @@
       },
       "facts": [
         {
+          "label": "Birth",
+          "text": "About 1899, from her age, 41, in the 1940 census.",
+          "grade": "B",
+          "sources": [
+            "bennett-1940-census"
+          ]
+        },
+        {
           "label": "Named as mother",
           "text": "Named on Clara's 1947 marriage record, with the maiden name Hart.",
           "grade": "A",
           "sources": [
             "vasquez-bennett-marriage-1947"
           ]
+        },
+        {
+          "label": "The bakery",
+          "text": "Ran the shop alone after George died, as the family remembers it.",
+          "grade": "D",
+          "sources": [
+            "family-interview-2026"
+          ]
+        },
+        {
+          "label": "Burial",
+          "text": "Buried beside George in 1990.",
+          "grade": "A",
+          "sources": [
+            "oak-hill-burials"
+          ]
         }
-      ]
+      ],
+      "bio": "She kept the family bakery open after her husband George died, as the family remembers it, and lived to see her great-grandchildren."
     },
     {
       "id": "edwin_marlowe",
@@ -383,8 +611,16 @@
         "date": "1930",
         "place": "Fairhaven, Ohio"
       },
-      "bio": "Possibly Thomas's father. The only evidence so far is an online family tree and the middle name Harold was given.",
+      "bio": "Possibly Thomas's father. The only evidence so far is an online family tree, and the middle name Harold was given.",
       "facts": [
+        {
+          "label": "Birth",
+          "text": "1858 in Pennsylvania, by the same online tree.",
+          "grade": "C",
+          "sources": [
+            "marlowe-online-tree"
+          ]
+        },
         {
           "label": "Possible father of Thomas",
           "text": "An online family tree names him. No original record has been found.",
@@ -392,8 +628,174 @@
           "sources": [
             "marlowe-online-tree"
           ]
+        },
+        {
+          "label": "Burial",
+          "text": "An Edwin Marlowe was buried at Oak Hill in 1930. The register does not say how he was related.",
+          "grade": "A",
+          "sources": [
+            "oak-hill-burials"
+          ]
         }
       ]
+    },
+    {
+      "id": "joseph_dunn",
+      "name": "Joseph Dunn",
+      "sex": "M",
+      "living": false,
+      "born": {
+        "date": "1915",
+        "place": "Fairhaven, Ohio"
+      },
+      "died": {
+        "date": "1983",
+        "place": "Columbus, Ohio"
+      },
+      "facts": [
+        {
+          "label": "Birth",
+          "text": "About 1915, by family memory.",
+          "grade": "D",
+          "sources": [
+            "family-interview-2026"
+          ]
+        },
+        {
+          "label": "Wedding witness",
+          "text": "Signed as a witness at Harold and Ruth's marriage in 1946.",
+          "grade": "A",
+          "sources": [
+            "marlowe-ellison-marriage-1946"
+          ]
+        },
+        {
+          "label": "Death",
+          "text": "Died before Pearl, whose 2001 obituary calls him her late husband. The family says 1983.",
+          "grade": "D",
+          "sources": [
+            "family-interview-2026",
+            "pearl-obituary-2001"
+          ]
+        }
+      ],
+      "bio": "Pearl Marlowe's husband. He signed the register as a witness at Harold and Ruth's wedding."
+    },
+    {
+      "id": "margaret_ellison",
+      "name": "Margaret Ellison",
+      "sex": "F",
+      "living": false,
+      "born": {
+        "date": "1922-06-30",
+        "place": "Fairhaven, Ohio"
+      },
+      "died": {
+        "date": "2008",
+        "place": "Fairhaven, Ohio"
+      },
+      "facts": [
+        {
+          "label": "Birth",
+          "text": "30 June 1922 by family memory. The 1940 census lists her as 17, which agrees.",
+          "grade": "B",
+          "sources": [
+            "ellison-1940-census",
+            "family-interview-2026"
+          ]
+        },
+        {
+          "label": "Burial",
+          "text": "Buried in the Ellison lot in 2008.",
+          "grade": "A",
+          "sources": [
+            "oak-hill-burials"
+          ]
+        }
+      ],
+      "bio": "Ruth's older sister. She never married, and lived in Fairhaven all her life."
+    },
+    {
+      "id": "patrick_byrne",
+      "name": "Patrick Byrne",
+      "sex": "M",
+      "living": false,
+      "born": {
+        "date": "1864",
+        "place": "County Clare, Ireland"
+      },
+      "died": {
+        "date": "1931",
+        "place": "County Clare, Ireland"
+      },
+      "facts": [
+        {
+          "label": "Birth",
+          "text": "About 1864, from his age, 47, in the 1911 census.",
+          "grade": "B",
+          "sources": [
+            "byrne-ireland-census-1911"
+          ]
+        },
+        {
+          "label": "Occupation",
+          "text": "Farmer, on his daughter's baptism entry.",
+          "grade": "A",
+          "sources": [
+            "nora-baptism-1896"
+          ]
+        },
+        {
+          "label": "Death",
+          "text": "1931, by family memory. No record has been found.",
+          "grade": "D",
+          "sources": [
+            "family-interview-2026"
+          ]
+        }
+      ],
+      "bio": "Nora's father, a farmer in County Clare, named on her baptism entry. He never saw his daughter again after 1914, as the family tells it."
+    },
+    {
+      "id": "honora_keane",
+      "name": "Honora Keane Byrne",
+      "sex": "F",
+      "living": false,
+      "born": {
+        "date": "1868",
+        "place": "County Clare, Ireland"
+      },
+      "died": {
+        "date": "1940",
+        "place": "County Clare, Ireland"
+      },
+      "facts": [
+        {
+          "label": "Birth",
+          "text": "About 1868, from her age, 43, in the 1911 census.",
+          "grade": "B",
+          "sources": [
+            "byrne-ireland-census-1911"
+          ]
+        },
+        {
+          "label": "Maiden name",
+          "text": "Keane, in the parish register.",
+          "grade": "A",
+          "sources": [
+            "nora-baptism-1896"
+          ]
+        },
+        {
+          "label": "Death",
+          "text": "1940, by family memory. No record has been found.",
+          "grade": "D",
+          "sources": [
+            "family-interview-2026"
+          ]
+        }
+      ],
+      "bio": "Nora's mother. Her maiden name, Keane, comes from the parish register."
     }
   ],
   "parents": [
@@ -496,7 +898,8 @@
       "parent": "walter_ellison",
       "grade": "A",
       "sources": [
-        "marlowe-ellison-marriage-1946"
+        "marlowe-ellison-marriage-1946",
+        "ellison-1940-census"
       ],
       "note": "Her marriage record names both parents."
     },
@@ -505,7 +908,8 @@
       "parent": "nora_byrne",
       "grade": "A",
       "sources": [
-        "marlowe-ellison-marriage-1946"
+        "marlowe-ellison-marriage-1946",
+        "ellison-1940-census"
       ],
       "note": "Her marriage record names both parents."
     },
@@ -514,7 +918,8 @@
       "parent": "george_bennett",
       "grade": "A",
       "sources": [
-        "vasquez-bennett-marriage-1947"
+        "vasquez-bennett-marriage-1947",
+        "bennett-1940-census"
       ],
       "note": "Her marriage record names both parents."
     },
@@ -523,7 +928,8 @@
       "parent": "lillian_hart",
       "grade": "A",
       "sources": [
-        "vasquez-bennett-marriage-1947"
+        "vasquez-bennett-marriage-1947",
+        "bennett-1940-census"
       ],
       "note": "Her marriage record names both parents."
     },
@@ -535,6 +941,42 @@
         "marlowe-online-tree"
       ],
       "note": "From a compiled online tree only. Treat as a lead."
+    },
+    {
+      "child": "nora_byrne",
+      "parent": "patrick_byrne",
+      "grade": "A",
+      "sources": [
+        "nora-baptism-1896"
+      ],
+      "note": "Her baptism entry names both parents."
+    },
+    {
+      "child": "nora_byrne",
+      "parent": "honora_keane",
+      "grade": "A",
+      "sources": [
+        "nora-baptism-1896"
+      ],
+      "note": "Her baptism entry names both parents."
+    },
+    {
+      "child": "margaret_ellison",
+      "parent": "walter_ellison",
+      "grade": "A",
+      "sources": [
+        "ellison-1940-census"
+      ],
+      "note": "Listed as a daughter in 1940."
+    },
+    {
+      "child": "margaret_ellison",
+      "parent": "nora_byrne",
+      "grade": "B",
+      "sources": [
+        "ellison-1940-census"
+      ],
+      "note": "Listed as a daughter of the head; Nora is his wife."
     }
   ],
   "unions": [
@@ -582,15 +1024,36 @@
       "b": "nora_byrne",
       "grade": "B",
       "sources": [
-        "marlowe-ellison-marriage-1946"
-      ]
+        "marlowe-ellison-marriage-1946",
+        "ellison-1940-census"
+      ],
+      "note": "Husband and wife in 1940. The wedding record has not been found."
     },
     {
       "a": "george_bennett",
       "b": "lillian_hart",
       "grade": "B",
       "sources": [
-        "vasquez-bennett-marriage-1947"
+        "vasquez-bennett-marriage-1947",
+        "bennett-1940-census"
+      ]
+    },
+    {
+      "a": "pearl_marlowe",
+      "b": "joseph_dunn",
+      "grade": "B",
+      "sources": [
+        "pearl-obituary-2001"
+      ],
+      "note": "Her obituary index entry names him as her late husband. No wedding record has been found."
+    },
+    {
+      "a": "patrick_byrne",
+      "b": "honora_keane",
+      "grade": "B",
+      "sources": [
+        "nora-baptism-1896",
+        "byrne-ireland-census-1911"
       ]
     }
   ],
@@ -713,6 +1176,72 @@
       "citation": "Tree profile for Edwin Marlowe, 1858–1930.",
       "url": "https://example.org/trees/marlowe/edwin",
       "notes": "Someone else's compiled tree with no sources attached. A lead only."
+    },
+    {
+      "id": "oak-hill-burials",
+      "title": "Oak Hill Cemetery · burial register",
+      "kind": "Cemetery",
+      "seen": "image",
+      "repository": "Oak Hill Cemetery, Fairhaven (fictional)",
+      "date": "1925",
+      "citation": "Burial register, books 2 to 6, Marlowe, Ellison and Bennett lots.",
+      "url": "https://example.org/records/oak-hill/register",
+      "notes": "Read from the images. Gives the year of each burial. It does not give birth dates or parents."
+    },
+    {
+      "id": "ellison-1940-census",
+      "title": "Ellison household · 1940 census",
+      "kind": "Census",
+      "seen": "image",
+      "repository": "National archives (fictional example)",
+      "date": "1940",
+      "citation": "Fairhaven, Ward 1, sheet 11A, household 203.",
+      "url": "https://example.org/records/census/1940/203",
+      "notes": "Read from the image. Walter, 50, carpenter; Nora, 44, wife, born in Ireland; Margaret, 17, and Ruth, 15, daughters."
+    },
+    {
+      "id": "bennett-1940-census",
+      "title": "Bennett household · 1940 census",
+      "kind": "Census",
+      "seen": "image",
+      "repository": "National archives (fictional example)",
+      "date": "1940",
+      "citation": "Fairhaven, Ward 3, sheet 7B, household 118.",
+      "url": "https://example.org/records/census/1940/118",
+      "notes": "Read from the image. George, 45, baker, own shop; Lillian, 41, wife; Clara, 16, daughter."
+    },
+    {
+      "id": "nora-baptism-1896",
+      "title": "Nora Byrne · baptism entry",
+      "kind": "Church register",
+      "seen": "image",
+      "repository": "Parish register, County Clare (fictional)",
+      "date": "1896-02-09",
+      "citation": "Baptisms 1880 to 1900, p. 61, entry 14.",
+      "url": "https://example.org/records/parish/61-14",
+      "notes": "Read from the image. Honora, daughter of Patrick Byrne, farmer, and Honora Keane; born 2 February, baptised 9 February 1896."
+    },
+    {
+      "id": "pearl-obituary-2001",
+      "title": "Pearl Marlowe Dunn · obituary",
+      "kind": "Newspaper",
+      "seen": "index",
+      "repository": "Columbus newspaper index (fictional)",
+      "date": "2001",
+      "citation": "Obituary index 2001, D, card 88.",
+      "url": "https://example.org/newspapers/index/dunn-88",
+      "notes": "Index entry only. Names her late husband Joseph Dunn and her late brother Harold."
+    },
+    {
+      "id": "byrne-ireland-census-1911",
+      "title": "Byrne household · 1911 census of Ireland",
+      "kind": "Census",
+      "seen": "index",
+      "repository": "National archives of Ireland (fictional entry)",
+      "date": "1911",
+      "citation": "County Clare, household return 9.",
+      "url": "https://example.org/records/ireland/1911/9",
+      "notes": "Seen as a transcript. Patrick, 47, farmer; Honora, 43, wife; Nora, 15, daughter."
     }
   ],
   "places": [
@@ -759,22 +1288,255 @@
         "ruth_ellison"
       ],
       "caption": "Outside the church in Fairhaven. Ruth wrote the date on the back.",
-      "credit": "Marlowe family album",
-      "url": "https://example.org/photos/marlowe-wedding-1946"
+      "credit": "Illustration for this invented family",
+      "file": "media/wedding-1946.jpg",
+      "describe": "A couple facing each other in front of a church door, the bride in a long veil"
+    },
+    {
+      "id": "nora-ship",
+      "kind": "place",
+      "title": "The crossing",
+      "date": "1914-05",
+      "people": [
+        "nora_byrne"
+      ],
+      "caption": "Nora came from Ireland alone in May 1914, aged eighteen.",
+      "credit": "Illustration for this invented family",
+      "file": "media/ship-1914.jpg",
+      "describe": "A young woman at a harbour rail watching a steamship with three funnels"
+    },
+    {
+      "id": "main-street",
+      "kind": "place",
+      "title": "Main Street, Fairhaven",
+      "date": "1938",
+      "people": [
+        "george_bennett",
+        "lillian_hart"
+      ],
+      "caption": "The Bennett bakery is the shop to the right of the church.",
+      "credit": "Illustration for this invented family",
+      "file": "media/main-street.jpg",
+      "describe": "A small-town main street with brick shops, a white church and a motor car"
+    },
+    {
+      "id": "portrait-harold",
+      "kind": "portrait",
+      "title": "Harold Edwin Marlowe",
+      "people": [
+        "harold_marlowe"
+      ],
+      "credit": "Silhouette drawn for this invented family",
+      "file": "media/portrait-harold.jpg",
+      "describe": "Cut-paper silhouette of Harold Edwin Marlowe"
+    },
+    {
+      "id": "portrait-ruth",
+      "kind": "portrait",
+      "title": "Ruth Ellison Marlowe",
+      "people": [
+        "ruth_ellison"
+      ],
+      "credit": "Silhouette drawn for this invented family",
+      "file": "media/portrait-ruth.jpg",
+      "describe": "Cut-paper silhouette of Ruth Ellison Marlowe"
+    },
+    {
+      "id": "portrait-nora",
+      "kind": "portrait",
+      "title": "Nora Byrne Ellison",
+      "people": [
+        "nora_byrne"
+      ],
+      "credit": "Silhouette drawn for this invented family",
+      "file": "media/portrait-nora.jpg",
+      "describe": "Cut-paper silhouette of Nora Byrne Ellison"
+    },
+    {
+      "id": "portrait-thomas",
+      "kind": "portrait",
+      "title": "Thomas Marlowe",
+      "people": [
+        "thomas_marlowe"
+      ],
+      "credit": "Silhouette drawn for this invented family",
+      "file": "media/portrait-thomas.jpg",
+      "describe": "Cut-paper silhouette of Thomas Marlowe"
+    },
+    {
+      "id": "portrait-ada",
+      "kind": "portrait",
+      "title": "Ada Finch Marlowe",
+      "people": [
+        "ada_finch"
+      ],
+      "credit": "Silhouette drawn for this invented family",
+      "file": "media/portrait-ada.jpg",
+      "describe": "Cut-paper silhouette of Ada Finch Marlowe"
+    },
+    {
+      "id": "portrait-walter",
+      "kind": "portrait",
+      "title": "Walter Ellison",
+      "people": [
+        "walter_ellison"
+      ],
+      "credit": "Silhouette drawn for this invented family",
+      "file": "media/portrait-walter.jpg",
+      "describe": "Cut-paper silhouette of Walter Ellison"
+    },
+    {
+      "id": "portrait-miguel",
+      "kind": "portrait",
+      "title": "Miguel Vasquez",
+      "people": [
+        "miguel_vasquez"
+      ],
+      "credit": "Silhouette drawn for this invented family",
+      "file": "media/portrait-miguel.jpg",
+      "describe": "Cut-paper silhouette of Miguel Vasquez"
+    },
+    {
+      "id": "portrait-clara",
+      "kind": "portrait",
+      "title": "Clara Bennett Vasquez",
+      "people": [
+        "clara_bennett"
+      ],
+      "credit": "Silhouette drawn for this invented family",
+      "file": "media/portrait-clara.jpg",
+      "describe": "Cut-paper silhouette of Clara Bennett Vasquez"
+    },
+    {
+      "id": "portrait-lillian",
+      "kind": "portrait",
+      "title": "Lillian Hart Bennett",
+      "people": [
+        "lillian_hart"
+      ],
+      "credit": "Silhouette drawn for this invented family",
+      "file": "media/portrait-lillian.jpg",
+      "describe": "Cut-paper silhouette of Lillian Hart Bennett"
+    },
+    {
+      "id": "portrait-pearl",
+      "kind": "portrait",
+      "title": "Pearl Marlowe Dunn",
+      "people": [
+        "pearl_marlowe"
+      ],
+      "credit": "Silhouette drawn for this invented family",
+      "file": "media/portrait-pearl.jpg",
+      "describe": "Cut-paper silhouette of Pearl Marlowe Dunn"
+    },
+    {
+      "id": "portrait-edwin",
+      "kind": "portrait",
+      "title": "Edwin Marlowe",
+      "people": [
+        "edwin_marlowe"
+      ],
+      "credit": "Silhouette drawn for this invented family",
+      "file": "media/portrait-edwin.jpg",
+      "describe": "Cut-paper silhouette of Edwin Marlowe"
+    },
+    {
+      "id": "doc-birth-1921",
+      "kind": "document",
+      "title": "Harold's birth in the county register",
+      "date": "1921-04-09",
+      "people": [
+        "harold_marlowe",
+        "thomas_marlowe",
+        "ada_finch"
+      ],
+      "caption": "Entry 344 names both parents, and gave the family back the name Finch.",
+      "credit": "Illustration for this invented family",
+      "file": "media/birth-register-1921.jpg",
+      "source": "harold-birth-1921",
+      "describe": "A handwritten register page of births with entry 344, Harold Edwin Marlowe, marked"
+    },
+    {
+      "id": "doc-passenger-1914",
+      "kind": "document",
+      "title": "Nora on the passenger list",
+      "date": "1914-05-03",
+      "people": [
+        "nora_byrne"
+      ],
+      "caption": "Line 22: a domestic servant, eighteen, going to her aunt in Fairhaven.",
+      "credit": "Illustration for this invented family",
+      "file": "media/passenger-list-1914.jpg",
+      "source": "nora-passenger-1914",
+      "describe": "A passenger list with line 22, Nora Byrne, marked"
+    },
+    {
+      "id": "doc-marriage-1946",
+      "kind": "document",
+      "title": "The marriage register",
+      "date": "1946-05-18",
+      "people": [
+        "harold_marlowe",
+        "ruth_ellison"
+      ],
+      "caption": "Names both sets of parents. Pearl and Joseph signed as witnesses.",
+      "credit": "Illustration for this invented family",
+      "file": "media/marriage-register-1946.jpg",
+      "source": "marlowe-ellison-marriage-1946",
+      "describe": "A marriage register entry for Harold Edwin Marlowe and Ruth Ellison"
     }
   ],
   "stories": [
     {
       "id": "nora-crossing",
       "title": "Nora's crossing",
+      "image": "nora-ship",
       "people": [
-        "nora_byrne"
+        "nora_byrne",
+        "patrick_byrne",
+        "honora_keane",
+        "walter_ellison"
       ],
       "sources": [
+        "nora-baptism-1896",
         "nora-passenger-1914",
+        "ellison-1940-census",
         "family-interview-2026"
       ],
-      "text": "In May 1914, three months before the war began, eighteen-year-old Nora Byrne stepped off a ship in New York. The passenger list calls her a domestic servant from County Clare and gives her destination as an aunt's house in Fairhaven, Ohio.\n\nThe family has always said she came from Ennis and never saw Ireland again. The first part is still family memory. The second we have no way to check."
+      "text": "In May 1914, three months before the war began, eighteen-year-old Nora Byrne stepped off a ship in New York. The passenger list calls her a domestic servant from County Clare and gives her destination as an aunt's house in Fairhaven, Ohio.\n\nShe was a farmer's daughter. The parish register shows her baptised on 9 February 1896, a week old, as Honora: her mother's name. By the time she reached the ship's list she was simply Nora.\n\nThe aunt's house was meant to be a beginning. It became the whole of her life. She married Walter Ellison, a Fairhaven carpenter, raised two daughters, Margaret and Ruth, and is buried beside him at Oak Hill.\n\nThe family has always said she came from Ennis, and that she never saw Ireland again. The register does not name a town, and nobody has yet found a second passage. Those two parts of the story are still family memory."
+    },
+    {
+      "id": "the-name-finch",
+      "title": "The name nobody remembered",
+      "image": "doc-birth-1921",
+      "people": [
+        "ada_finch",
+        "thomas_marlowe",
+        "harold_marlowe",
+        "pearl_marlowe"
+      ],
+      "sources": [
+        "harold-birth-1921",
+        "marlowe-1940-census"
+      ],
+      "text": "When this archive began, the family could name Thomas Marlowe but not his wife. She was remembered only as Harold's mother.\n\nThe 1940 census gave her back a first name: Ada, forty-seven, the wife of a railway clerk. It did not say who she had been before.\n\nThe answer was in the county birth register. Entry 344, for 9 April 1921, records Harold Edwin Marlowe, and in the last column, headed “Mother, maiden name”, the clerk wrote Ada Finch.\n\nOne line in one book. It opens a whole new branch of the family, and it is where the research goes next."
+    },
+    {
+      "id": "may-wedding",
+      "title": "A wedding in May",
+      "image": "marlowe-wedding-1946",
+      "people": [
+        "harold_marlowe",
+        "ruth_ellison",
+        "pearl_marlowe",
+        "joseph_dunn"
+      ],
+      "sources": [
+        "marlowe-ellison-marriage-1946",
+        "harold-draft-1942",
+        "harold-obituary-1998"
+      ],
+      "text": "Harold Marlowe registered for the draft in 1942. His obituary says he served until 1945. Within a year of coming home he was standing in front of a county clerk with Ruth Ellison, a young teacher whose mother had come from Ireland.\n\nThe register for 18 May 1946 names all four parents, which is why it matters so much to this archive. It also carries two more signatures. The witnesses were Harold's sister, Pearl Marlowe, and a man named Joseph Dunn.\n\nPearl's own obituary, more than fifty years later, calls her Pearl Marlowe Dunn."
     }
   ],
   "questions": [
@@ -795,7 +1557,7 @@
         "edwin_marlowe"
       ],
       "status": "open",
-      "next": "Find Thomas's death record from 1961, and the 1900 census household."
+      "next": "Find Thomas's 1961 death certificate, and the family in the 1900 census. The burial register shows an Edwin Marlowe but not how he was related."
     },
     {
       "id": "q-harold-service",
@@ -805,9 +1567,39 @@
       ],
       "status": "open",
       "next": "Read the full obituary, then request his service record."
+    },
+    {
+      "id": "q-ada-maiden",
+      "text": "What was Ada Marlowe's maiden name?",
+      "people": [
+        "ada_finch"
+      ],
+      "status": "answered",
+      "next": "Answered by Harold's 1921 birth entry: Finch."
+    },
+    {
+      "id": "q-finch-parents",
+      "text": "Who were Ada Finch's parents?",
+      "people": [
+        "ada_finch"
+      ],
+      "status": "open",
+      "next": "Look for Ada, aged about 7, in the 1900 census of the counties around Fairhaven."
     }
   ],
   "changelog": [
+    {
+      "date": "2026-03-08",
+      "text": "Read the Oak Hill burial register, which settled nine death years in one afternoon."
+    },
+    {
+      "date": "2026-02-20",
+      "text": "Found Nora's baptism in the parish register, and with it her parents, Patrick Byrne and Honora Keane."
+    },
+    {
+      "date": "2026-02-02",
+      "text": "Read the 1940 census for the Ellison and Bennett households."
+    },
     {
       "date": "2026-01-15",
       "text": "Read Nora Byrne's 1914 passenger list and wrote her story."
